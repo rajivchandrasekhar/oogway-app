@@ -85,16 +85,20 @@ let prompt = null, added = false;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e });
 addEventListener('appinstalled', () => { added = true; close(); if (ui.screen === 'feed') drawEnd(); toast('Added. Open Oogway from its new icon tomorrow.') });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
-const nudge = () => installed || added ? '' : `<div class="nudge"><img src="icon-192.png" alt=""><span><b>Add Oogway to your home screen</b>So tomorrow's seven are one tap away.</span><button class="cta" id="add">Add to home screen</button></div>`;
+const nudge = () => installed || added ? '' : `<button class="nudge" data-add><img src="icon-192.png" alt="">Add Oogway to your home screen</button>`;
+const nudgeRow = () => installed || added ? '' : `<button class="nudgerow" data-add><img src="icon-192.png" alt=""><span><b>Add Oogway to your home screen</b>Open tomorrow's cards in one tap</span>${icon(I.go, 18)}</button>`;
 const steps = list => `<ol class="steps">${list.map(t => `<li><span>${t}</span></li>`).join('')}</ol>`;
 const addHome = async () => {
   if (prompt) { const p = prompt; prompt = null; p.prompt(); await p.userChoice; return }
-  show('<h2 id="dt">Add Oogway to your home screen</h2>' + steps(iPhone
+  const crios = /CriOS/.test(navigator.userAgent);
+  show('<h2 id="dt">Add Oogway to your home screen</h2>' + steps(crios
+    ? ['Tap <b>Share</b> at the top of Chrome', 'Tap <b>Add to Home Screen</b>', 'Tap <b>Add</b>']
+    : iPhone
     ? ['Tap the <b>three dots</b> at the bottom of Safari', 'Tap <b>Share</b>', 'Tap <b>Add to Home Screen</b> (under <b>View More</b> if you don\'t see it)', 'Tap <b>Add</b>']
     : ['Tap <b>\u22ee</b> at the top of Chrome', 'Tap <b>Add to Home screen</b>', 'Tap <b>Install</b>'])
-    + (iPhone ? '<p class="note">See a Share button already? Start at step 2.</p>' : ''));
+    + (iPhone && !crios ? '<p class="note">See a Share button already? Start at step 2.</p>' : ''));
 };
-document.addEventListener('click', e => { if (e.target.closest('#add')) addHome() });
+document.addEventListener('click', e => { if (e.target.closest('[data-add]')) addHome() });
 if (installed) setTimeout(() => toast('Opened from your home screen. Test code: ' + Sync.code), 600);
 
 const drawEnd = () => {
@@ -103,7 +107,7 @@ const drawEnd = () => {
   const [h, p, b] = old ? [n === N ? 'You have read all seven' : `${N - n} still to finish`, "These are an earlier day's cards.", '<button class="cta" data-today>Go to today\'s cards</button>']
     : newDay() ? ['A new day has started', met ? 'You finished all seven.' : 'You can still finish these cards later, from My activity.', '<button class="cta" data-today>Open today\'s cards</button>']
     : met && final ? ["That's all seven, and the last set", 'Today is complete, and so is this test. Thank you for reading. Every card stays here to reread.', '<button class="cta" data-go="activity">See my activity</button>']
-    : met ? ["That's today's seven", '<b>Come back tomorrow.</b> Seven new cards will be waiting.', nudge() + '<button class="txt" data-go="activity">See my activity</button>']
+    : met ? ["That's today's seven", '<b>Come back tomorrow.</b> Seven new cards will be waiting.', '<button class="cta" data-go="activity">See my activity</button>' + nudge()]
     : [`${N - n} still to finish`, 'Scroll to the bottom of each card to complete today.', more];
   $('end').innerHTML = `<div class="big">${ring(N, n, 7)}<div>${n === N ? icon(I.tick, 44) : `<b>${n}</b>of ${N}`}</div></div><h2>${h}</h2><p>${p}</p>${b}`;
 };
@@ -217,7 +221,10 @@ const drawActivity = () => {
   const rows = Object.values(at), unread = rows.filter(r => s.sets[r.n].d < today && !s.cards[r.c.id]?.r);
   const seen = rows.filter(r => s.cards[r.c.id]?.o && (!ui.liked || s.cards[r.c.id].fb === 'like')).sort((a, b) => s.cards[b.c.id].o - s.cards[a.c.id].o);
   const row = (r, d) => `<button class="lrn" data-set="${r.n}" data-card="${r.i}">${esc(r.c.title)}<span>${when(d)}, ${esc(r.c.theme)}</span></button>`;
-  $('act').innerHTML = `<h1 tabindex="-1">${h}</h1><p>${p}</p>
+  const nth = s.sets.length, over = nth >= Logic.TOTAL, fin = done && phase === 'today';
+  const top = !fin ? `<h1 tabindex="-1">${h}</h1><p>${p}</p>`
+    : `<h1 tabindex="-1">Day ${nth} complete</h1><p>${over ? 'That was the last day. Thank you for reading.' : `<b>${Logic.TOTAL - nth} more to go.</b> Come back tomorrow for seven new cards.`}</p><div class="days7" aria-hidden="true">${[...Array(Logic.TOTAL)].map((_, i) => `<i class="${s.sets[i]?.on.length >= N ? 'on' : ''}"></i>`).join('')}</div>`;
+  $('act').innerHTML = `${top}${nudgeRow()}
 <section><div class="week">${days.map(d => { const x = Logic.setOn(s, d), n = x?.on.length || 0, m = (s.days[d]?.s || 0) / 60; return `<div class="${n >= N ? 'ok' : ''} ${d === today ? 'now' : d > today ? 'soon' : ''}"><i>${n >= N ? icon(I.tick, 18) : ''}<u style="height:${n / N * 100}%"></u></i>${d === today ? 'Today' : dayName(d)}<span>${x ? `${n}/${N}` : '&ndash;'}</span><span>${d > today ? '&nbsp;' : `${Math.round(m * 10) / 10}m`}</span></div>` }).join('')}</div>
 <p class="note">Under each day: cards read, then time spent. A day is complete when all ${N} cards are read that day.</p></section>
 <div class="two"><section><b>${all}</b><span>${all === 1 ? 'card' : 'cards'} read so far</span></section>

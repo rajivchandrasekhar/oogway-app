@@ -15,9 +15,10 @@ if (!/iPhone|iPad|iPod/.test(navigator.userAgent)) document.write('<link rel="ma
 <link rel="stylesheet" href="../style.css">
 <style>
 .end{justify-content:safe center;gap:12px;padding:20px}.end .big{width:104px;margin:0}
-.nudge{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;text-align:start;width:100%;background:var(--pill);border-radius:18px;padding:14px;margin-top:6px}
-.nudge img{width:48px;height:48px;border-radius:12px}.nudge span{font-size:14px;line-height:1.35;color:var(--soft)}.nudge b{display:block;font-size:15px;color:var(--ink)}
-.nudge .cta{grid-column:1/-1;margin:0;min-height:48px}
+.end .big div svg{width:40px;height:40px}
+.nudge{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;font-size:14px;font-weight:500;color:var(--link);flex:none}.nudge img{width:22px;height:22px;border-radius:6px}
+.nudgerow{display:flex;align-items:center;gap:12px;width:100%;flex:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px;margin:0 0 12px}.nudgerow img{width:34px;height:34px;border-radius:9px}.nudgerow span{flex:1;font-size:13px;line-height:1.35;color:var(--soft)}.nudgerow b{display:block;font-size:14px;color:var(--ink)}
+.days7{display:flex;gap:5px;margin:0 0 16px;flex:none}.days7 i{flex:1;height:6px;border-radius:3px;background:var(--rail)}.days7 i.on{background:var(--link)}
 .steps{list-style:none;padding:0;margin:0 0 8px;counter-reset:s}.steps li{counter-increment:s;display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:12px 0}
 .steps li::before{content:counter(s);width:26px;height:26px;border-radius:50%;background:var(--pill);display:grid;place-items:center;font-size:13px;font-weight:600;flex:none}
 @media(max-height:640px){.end .big{display:none}}
