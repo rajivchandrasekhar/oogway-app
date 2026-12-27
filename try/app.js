@@ -85,7 +85,7 @@ let prompt = null, added = false;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); prompt = e });
 addEventListener('appinstalled', () => { added = true; close(); if (ui.screen === 'feed') drawEnd(); toast('Added. Open Oogway from its new icon tomorrow.') });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
-const nudge = () => installed || added ? '' : `<button class="nudge" data-add><img src="icon-192.png" alt="">Add Oogway to your home screen</button>`;
+const nudge = () => installed || added ? '' : `<button class="nudge" data-add><img src="icon-192.png" alt=""><span><b>Add Oogway to your home screen</b>Open tomorrow's cards in one tap</span></button>`;
 const nudgeRow = () => installed || added ? '' : `<button class="nudgerow" data-add><img src="icon-192.png" alt=""><span><b>Add Oogway to your home screen</b>Open tomorrow's cards in one tap</span>${icon(I.go, 18)}</button>`;
 const steps = list => `<ol class="steps">${list.map(t => `<li><span>${t}</span></li>`).join('')}</ol>`;
 const addHome = async () => {
