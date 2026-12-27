@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Oogway</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Seven short stories worth your time, every day.">
+<meta property="og:title" content="Oogway">
+<meta property="og:description" content="Seven short stories worth your time, every day.">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<main id="welcome" class="screen">
+  <div class="top"><b class="logo">Oogway</b></div>
+  <div class="fan" aria-hidden="true"><i></i><i></i><img src="images/whale-fall.jpg" alt=""></div>
+  <div class="ticker">
+    <ul aria-label="Themes"><li>History</li><li>Science</li><li>Business &amp; tech</li><li>Art</li><li>Culture</li><li>Nature</li></ul>
+    <ul aria-hidden="true"><li>History</li><li>Science</li><li>Business &amp; tech</li><li>Art</li><li>Culture</li><li>Nature</li></ul>
+  </div>
+  <div class="foot">
+    <h1 tabindex="-1">Learn interesting stuff daily</h1>
+    <p>Seven short stories worth your time, every day.</p>
+    <form id="enter">
+      <label for="code">Invite code</label>
+      <input id="code" autocomplete="off" autocapitalize="none" autocorrect="off" aria-describedby="err" spellcheck="false" required>
+      <button class="cta" id="enterb">Continue</button>
+      <p id="err" role="alert"></p>
+    </form>
+    <p class="note">This is a small test. We can see which cards you open, how long you spend and what you tap, along with your name. We only use it to improve Oogway.</p>
+  </div>
+</main>
+
+<main id="goal" class="screen" hidden>
+  <div class="top"><b class="logo">Oogway</b></div>
+  <div class="mid">
+    <h1 tabindex="-1">How long would you like to spend each day?</h1>
+    <div class="big" id="goalring"></div>
+    <div class="opts" id="opts" role="group" aria-label="Minutes a day"></div>
+  </div>
+  <div class="foot">
+    <button class="cta" id="setgoal">Set my goal</button>
+    <p class="note">You can change this in My activity.</p>
+  </div>
+</main>
+
+<main id="msg" class="screen" hidden>
+  <div class="top"><b class="logo">Oogway</b></div>
+  <div class="say" id="say"></div>
+</main>
+
+<main id="feed" class="screen" hidden>
+  <div class="top"><b class="logo">Oogway</b>
+    <button class="mine" data-go="activity"><span id="ring"></span>My activity</button></div>
+  <div id="deck"></div>
+  <div class="nav">
+    <button id="prev" aria-label="Previous card"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <div id="pos" aria-live="polite"></div>
+    <button id="next" aria-label="Next card"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</main>
+
+<main id="activity" class="screen" hidden>
+  <div class="top"><button class="back" data-today><svg width="22" height="22" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Today's cards</button></div>
+  <div class="page" id="act"></div>
+</main>
+
+<div id="toast" role="status"></div>
+<dialog id="dlg" aria-labelledby="dt"><button class="x" id="x" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="sh" id="sh"></div></dialog>
+<script src="config.js"></script>
+<script src="cards.js"></script>
+<script src="logic.js"></script>
+<script src="sync.js"></script>
+<script src="app.js"></script>
+</body></html>
