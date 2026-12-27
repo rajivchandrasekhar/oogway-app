@@ -21,9 +21,22 @@ const isRead = i => !!saved(CARDS[i]).r;
 const readCount = () => CARDS.filter((_, i) => isRead(i)).length;
 const log = (k, v, x, i = ui.cur) => Sync.log(k, ui.view, CARDS[i]?.id || '', v, x);
 
+/* ---------- light and dark ---------- */
+// Light unless the friend has chosen dark on this phone.
+const look = dark => {
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  document.querySelectorAll('.mode').forEach(b => { b.setAttribute('aria-pressed', dark); b.innerHTML = icon(dark ? I.sun : I.moon) });
+};
+const isDark = () => document.documentElement.dataset.theme === 'dark';
+
 /* ---------- small drawings ---------- */
 const icon = (d, w = 21) => `<svg width="${w}" height="${w}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
-const I = { like: 'M7 11l4-8c2 0 3 1 3 3l-1 4h6c1 0 2 1 2 2l-2 7c0 1-1 2-2 2H7zM3 11h4v10H3z', less: 'M12 3a9 9 0 100 18 9 9 0 000-18zM8 12h8', go: 'M5 12h14M13 6l6 6-6 6', tick: 'M5 12.5l4.5 4.5L19 7.5' };
+const I = { like: 'M7 11l4-8c2 0 3 1 3 3l-1 4h6c1 0 2 1 2 2l-2 7c0 1-1 2-2 2H7zM3 11h4v10H3z', less: 'M12 3a9 9 0 100 18 9 9 0 000-18zM8 12h8', go: 'M5 12h14M13 6l6 6-6 6', tick: 'M5 12.5l4.5 4.5L19 7.5', moon: 'M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z', sun: 'M12 8a4 4 0 100 8 4 4 0 000-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19' };
+document.querySelectorAll('.top').forEach(t => {
+  t.insertAdjacentHTML('beforeend', '<button class="mode" aria-label="Dark mode"></button>');
+  t.lastElementChild.onclick = () => { look(!isDark()); try { localStorage.setItem('oogway-dark', isDark() ? '1' : '') } catch {} };
+});
+{ let dark = false; try { dark = !!localStorage.getItem('oogway-dark') } catch {} look(dark) }
 // A ring split into `goal` segments, filled up to `done` of them.
 const ring = (goal, done, w) => {
   const gap = goal > 1 ? 14 : 0, seg = 360 / goal, pt = a => { const r = (a - 90) * Math.PI / 180; return `${50 + 44 * Math.cos(r)} ${50 + 44 * Math.sin(r)}` };
@@ -37,7 +50,7 @@ const pic = c => `<figure><img src="images/${esc(c.image.src)}" alt="${esc(c.ima
 const head = t => esc(t).replace(/\S+-\S+/g, '<span class="nb">$&</span>');
 
 /* ---------- cards ---------- */
-const cardHTML = (c, i) => `<article data-i="${i}" aria-label="Card ${i + 1} of ${N}"><div class="scr" tabindex="0">${pic(c)}
+const cardHTML = (c, i) => `<article data-i="${i}" data-t="${esc(c.theme)}" aria-label="Card ${i + 1} of ${N}"><div class="scr" tabindex="0">${pic(c)}
 <div class="in"><span class="theme">${esc(c.theme)}</span><h2>${head(c.title)}</h2>${c.paras.map(t => `<p>${esc(t)}</p>`).join('')}
 <div class="src"><button class="srcb" data-open="sources"><span class="th">${c.sources.map(s => `<i>${esc(s.abbr)}</i>`).join('')}</span><span>${plural(c.sources.length, 'source')}</span></button>${c.disputed ? '<button class="differ" data-open="sources">Some of this is disputed</button>' : ''}</div>
 <h3>Where next?<span class="prog"></span></h3><div class="pills">${c.followups.map((f, k) => `<button data-q="${k}">${esc(f.q)}${icon(I.go, 18)}</button>`).join('')}</div></div></div>
@@ -85,7 +98,8 @@ const place = f => {
     c.style.zIndex = N + 1 - i;
     c.classList.toggle('far', o > 2.99 || o < -1.99);
     if (o < 0) c.style.transform = `translateX(${o * 118}%) rotate(${o * 8}deg)`;
-    else { const k = Math.min(o, 3); c.style.transform = `translateY(${k * 11}px) scale(${1 - k * .05})` }
+    else { const k = Math.min(o, 2); c.style.transform = `translateX(${k * 14}px) scale(${1 - k * .05})` }
+    c.style.transformOrigin = o < 0 ? '50% 100%' : '100% 50%';
     c.style.background = o < .6 ? 'var(--card)' : o < 1.6 ? 'var(--back)' : 'var(--back2)';
     c.inert = i !== base;
   });
@@ -239,10 +253,10 @@ const welcome = (error = '') => {
 const STOPPED = { code: "We don't recognise that code. Check it against your invite.", off: 'This code has been switched off. Please ask whoever invited you.' };
 const NO_NET = "We couldn't connect. Check your internet and try again.";
 
-// The first time, the top card leans left and settles back, to show that it moves.
+// The first time, the top card wiggles left twice and settles back, to show that it can be swiped.
 const hint = () => setTimeout(() => {
   if (ui.screen !== 'feed' || ui.hinted || ui.cur || $('deck').classList.contains('drag') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  place(.13); setTimeout(() => $('deck').classList.contains('drag') || place(ui.cur), 420);
+  [.16, 0, .16, 0].forEach((f, k) => setTimeout(() => ui.screen === 'feed' && !ui.cur && !$('deck').classList.contains('drag') && place(f), k * 340));
 }, 900);
 // A message can't show above an open panel, so it waits until the panel closes.
 let waiting = '';

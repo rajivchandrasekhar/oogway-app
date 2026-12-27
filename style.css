@@ -1,5 +1,5 @@
 /* Colours, type and the card itself come from the signed-off card in design/sample-card. */
-:root{color-scheme:light dark;--bg:light-dark(#dddcd8,#111211);--card:light-dark(#fbfbfa,#1d1e1d);--back:light-dark(#efeeeb,#181918);--back2:light-dark(#e6e5e1,#151615);--ink:light-dark(#1d1e1c,#ecebe7);--soft:light-dark(#5f605a,#a5a69f);--line:light-dark(#e2e1dc,#323431);--pill:light-dark(#f0efeb,#282a28);--link:light-dark(#3d5650,#abc4bc);--on:light-dark(#fbfbfa,#1d1e1c);--rail:light-dark(#c4c3bd,#393b38)}
+:root{color-scheme:light dark;--bg:light-dark(#f2e8d7,#111211);--card:light-dark(#fffdf8,#1d1e1d);--back:light-dark(#fbf4e8,#181918);--back2:light-dark(#f5ecdc,#151615);--ink:light-dark(#2a241d,#ecebe7);--soft:light-dark(#6b6153,#a5a69f);--line:light-dark(#eadfca,#323431);--pill:light-dark(#f7efe0,#282a28);--link:light-dark(#0f6e63,#abc4bc);--on:light-dark(#fffdf8,#1d1e1c);--rail:light-dark(#d5c7ac,#393b38)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html,body{height:100%}
@@ -16,7 +16,8 @@ h1{font:500 34px/1.08 Newsreader,Georgia,serif;letter-spacing:-.015em;margin:0;t
 .screen{height:100%;max-width:460px;margin:auto;padding:0 20px;display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:none;animation:in .32s cubic-bezier(.22,.8,.3,1)}
 #feed{overflow:hidden}#activity{animation-name:side}
 @keyframes in{from{opacity:0;transform:translateY(10px)}}@keyframes side{from{opacity:0;transform:translateX(36px)}}
-.top{display:flex;justify-content:space-between;align-items:center;min-height:52px;flex:none}
+.top{display:flex;align-items:center;gap:12px;min-height:52px;flex:none}
+.mode{margin-left:auto;width:44px;height:44px;display:grid;place-items:center;flex:none;margin-right:-10px}.mine{margin-left:auto}.mine+.mode{margin-left:0}
 .back{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:500}
 .foot{margin-top:auto;padding:18px 0 22px;flex:none}
 
@@ -53,7 +54,7 @@ input{font:500 16px "Instrument Sans",sans-serif;color:var(--ink);background:var
 
 /* Deck */
 #deck{position:relative;flex:1;min-height:0;max-height:820px;margin-block:auto;width:100%;touch-action:pan-y}
-article{position:absolute;inset:4px 0 26px;background:var(--card);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;touch-action:pan-y;transform-origin:50% 100%;transition:transform .46s cubic-bezier(.2,.85,.25,1),background .3s;box-shadow:0 1px 2px #0000000f,0 18px 40px -18px #00000052;will-change:transform}
+article{position:absolute;inset:4px 16px 14px 0;background:var(--card);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;touch-action:pan-y;transform-origin:50% 100%;transition:transform .46s cubic-bezier(.2,.85,.25,1),background .3s;box-shadow:0 1px 2px #0000000f,0 18px 40px -18px #00000052;will-change:transform}
 article.far{visibility:hidden}
 #deck.drag article{transition:none;user-select:none;-webkit-user-select:none}
 .scr{overflow-y:auto;flex:1;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y}
