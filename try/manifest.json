@@ -1,0 +1,2 @@
+{"id":"/oogway-app/try/","name":"Oogway test","short_name":"Oogway test","start_url":"./","scope":"./","display":"standalone","background_color":"#f2e8d7","theme_color":"#f2e8d7",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
