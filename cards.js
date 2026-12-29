@@ -2583,5 +2583,462 @@ window.DAYS = [
     }
    ]
   }
+ ],
+ [
+  {
+   "id": "goddard-nyt",
+   "theme": "Science and history",
+   "title": "The New York Times mocked a rocket pioneer, then apologised 49 years later",
+   "paras": [
+    "In January 1920, a New York Times editorial laughed at Robert Goddard, an American physicist, for suggesting that a rocket could reach the Moon. Rockets, it said, could not work in empty space, with no air to push against. Goddard seemed to lack the knowledge “ladled out daily in high schools”.",
+    "The newspaper was wrong. A rocket needs no air: throwing gas out backwards is enough to drive it forwards. On 17 July 1969, with three astronauts already flying to the Moon, the Times printed a correction. It ended: “The Times regrets the error.” Goddard had died 24 years earlier."
+   ],
+   "image": {
+    "src": "goddard.jpg",
+    "alt": "Robert Goddard standing in snow beside the thin frame of the 1926 rocket",
+    "credit": "Goddard and the 1926 rocket. NASA",
+    "pos": "50% 50%",
+    "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002224",
+    "licence": "Public domain"
+   },
+   "sources": [
+    {
+     "abbr": "SMTH",
+     "name": "Smithsonian's Air & Space magazine",
+     "note": "Covers the 1920 editorial, Goddard's response, his later work, his death in 1945 and the correction.",
+     "url": "https://www.smithsonianmag.com/air-space-magazine/the-misunderstood-professor-26066829/"
+    },
+    {
+     "abbr": "NASA",
+     "name": "NASA",
+     "note": "Says the editorial wrongly claimed rockets need air to push against, and quotes the 1969 correction.",
+     "url": "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Did Goddard's rocket ever fly?",
+     "a": "Yes. In 1926 he flew the world's first liquid-fuelled rocket from a farm in Massachusetts. It rose 41 feet (12 metres), flew for two and a half seconds and landed in a cabbage field.",
+     "sources": [
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/"
+      }
+     ]
+    },
+    {
+     "q": "How did Goddard react to being mocked?",
+     "a": "He mostly avoided reporters and kept working. From 1930 he did much of his research far away near Roswell, New Mexico.",
+     "sources": [
+      {
+       "name": "Smithsonian Air & Space",
+       "url": "https://www.smithsonianmag.com/air-space-magazine/the-misunderstood-professor-26066829/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tagore-nobel",
+   "theme": "Culture and history",
+   "title": "When Tagore won the Nobel, US papers stressed that he wasn't white",
+   "paras": [
+    "In November 1913, a cable told Rabindranath Tagore that he had won the Nobel Prize in Literature. The judges had been drawn above all to Gitanjali, a book of religious poems that Tagore had put into English himself. He was the first winner from Asia.",
+    "Some Western reactions were ugly. The New York Times noted that it was the first time the prize had gone to “anybody but a white person”. A Los Angeles Times column was headlined “The Ignoble Decision: Hindu Poet Unworthy of Nobel Prize”. In India, a Calcutta daily called it an epoch in the country's history."
+   ],
+   "image": {
+    "src": "tagore.jpg",
+    "alt": "Rabindranath Tagore in profile, with a long beard",
+    "credit": "Tagore in 1909, four years before the prize. Public domain",
+    "pos": "50% 25%",
+    "link": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg",
+    "licence": "Public domain"
+   },
+   "sources": [
+    {
+     "abbr": "NOB",
+     "name": "The Nobel Prize",
+     "note": "The 1913 presentation speech: why Gitanjali stood out, and that Tagore wrote its English version.",
+     "url": "https://nobelprize.org/prizes/literature/1913/ceremony-speech"
+    },
+    {
+     "abbr": "SCRL",
+     "name": "Scroll",
+     "note": "Describes the cable, the Los Angeles Times column, other papers' remarks and the Calcutta reaction.",
+     "url": "https://scroll.in/article/823578/scroll_in"
+    },
+    {
+     "abbr": "IC",
+     "name": "India Currents",
+     "note": "Quotes the New York Times.",
+     "url": "https://indiacurrents.com/100-years-after-the-nobel-prize/"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Which national anthems did Tagore write?",
+     "a": "India's and Bangladesh's national anthems are both Tagore songs, and Sri Lanka's is credited to Tagore too. In all, Tagore wrote over 2,000 songs.",
+     "sources": [
+      {
+       "name": "The Conversation",
+       "url": "https://theconversation.com/no-bob-dylan-isnt-the-first-lyricist-to-win-the-nobel-67023"
+      }
+     ]
+    },
+    {
+     "q": "Which famous poet championed Tagore's Gitanjali?",
+     "a": "W. B. Yeats, the Irish poet, wrote the introduction to the English edition. Yeats won a Nobel ten years after Tagore.",
+     "sources": [
+      {
+       "name": "The Conversation",
+       "url": "https://theconversation.com/no-bob-dylan-isnt-the-first-lyricist-to-win-the-nobel-67023"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "everest-watch",
+   "theme": "History and business",
+   "title": "Rolex advertised its Everest triumph, but Hillary's summit watch was a Smiths",
+   "paras": [
+    "On 29 May 1953, Edmund Hillary and Tenzing Norgay became the first people known to reach the top of Everest. Four days later, Rolex took a full newspaper page to say its watch had been up there. The expedition had indeed carried Rolex watches.",
+    "But the watch Hillary handed to London's clockmakers that year, as the one he wore to the summit, was a British Smiths, specially oiled to run in the cold. Smiths was quick with its own advertisement: “On Top of the World!”"
+   ],
+   "image": {
+    "src": "everest.jpg",
+    "alt": "Edmund Hillary and Tenzing Norgay smiling in climbing gear",
+    "credit": "Hillary and Tenzing in 1953. Jamling Tenzing Norgay, CC BY-SA 3.0",
+    "pos": "50% 40%",
+    "link": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
+    "licence": "CC BY-SA 3.0"
+   },
+   "disputed": {
+    "title": "What's disputed: did Hillary wear the Smiths at the summit?",
+    "versions": [
+     [
+      "The Science Museum Group",
+      "says yes."
+     ],
+     [
+      "Teddy Baldassarre",
+      "says it can't be known for sure, as Hillary never clearly said."
+     ],
+     [
+      "Rolex",
+      "says the two climbers were equipped with its watches, without saying which one reached the top."
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "abbr": "SCM",
+     "name": "Science Museum Group",
+     "note": "Says Hillary wore this Smiths watch to the summit and gave it to the Worshipful Company of Clockmakers that year.",
+     "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557948"
+    },
+    {
+     "abbr": "TB",
+     "name": "Teddy Baldassarre, a watch dealer",
+     "note": "Describes both advertisements, and says it is not certain which watch Hillary wore at the top.",
+     "url": "https://teddybaldassarre.com/en-int/blogs/watches/smiths-everest"
+    },
+    {
+     "abbr": "RLX",
+     "name": "Rolex",
+     "note": "Says Hillary and Norgay were equipped with its Oyster Perpetual watches.",
+     "url": "https://www.rolex.com/oyster-story/living-laboratory/sir-edmund-hillary-tenzing-norgay"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Did Hillary have a Rolex too?",
+     "a": "Yes. Rolex gave Hillary, Norgay and the expedition leader, John Hunt, early versions of what became its Explorer watch. Hillary's is now in a watch museum in Zurich.",
+     "sources": [
+      {
+       "name": "Teddy Baldassarre",
+       "url": "https://teddybaldassarre.com/en-int/blogs/watches/smiths-everest"
+      }
+     ]
+    },
+    {
+     "q": "Where can you see Hillary's Smiths watch?",
+     "a": "In the Science Museum in London, in the Clockmakers' Museum gallery. The museum advises checking that it is on display before you go.",
+     "sources": [
+      {
+       "name": "Science Museum Group",
+       "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8557948"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chatgpt-eight",
+   "theme": "Technology and business",
+   "title": "Eight Google researchers invented the engine inside ChatGPT. All eight left",
+   "paras": [
+    "In 2017, eight researchers at Google published a paper called “Attention Is All You Need”. It described the Transformer, a new way for a computer to read language: it weighs every word in a sentence against every other word, instead of going one at a time.",
+    "Five years later came ChatGPT, built by a rival, OpenAI. The T in its name stands for Transformer. One by one, all eight authors left Google, mostly to start companies of their own. A Bloomberg writer asked the obvious question: how did Google miss the boat?"
+   ],
+   "image": {
+    "src": "chatgpt.jpg",
+    "alt": "A sentence with lines from the word bank to every other word, the thickest going to river",
+    "credit": "How a Transformer links words, simplified. Drawing by Oogway",
+    "pos": "50% 50%",
+    "link": "",
+    "licence": "Made for Oogway"
+   },
+   "sources": [
+    {
+     "abbr": "GOOG",
+     "name": "Google Research",
+     "note": "Announces the Transformer in August 2017, names the eight researchers and explains how it compares words.",
+     "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/"
+    },
+    {
+     "abbr": "AP",
+     "name": "Bloomberg's account, reprinted by Advisor Perspectives",
+     "note": "Says all eight had left by July 2023, and describes Google as too layered and too cautious about new products.",
+     "url": "https://www.advisorperspectives.com/articles/2023/07/13/ai-superstars-that-google-lost"
+    },
+    {
+     "abbr": "IBM",
+     "name": "IBM",
+     "note": "Says GPT stands for “generative pretrained transformer”, built on the design in the 2017 paper.",
+     "url": "https://www.ibm.com/think/topics/gpt"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Why was the Transformer such a breakthrough?",
+     "a": "Earlier systems mostly read a sentence one word at a time, so they were slow to train and struggled to link words far apart. The Transformer looks at all the words together and works out which ones matter to each other. In “I arrived at the bank after crossing the river”, it can tie “bank” to “river”. Because the words no longer wait their turn, the work can be split across many chips at once. That made it practical to train far bigger models on far more text, which is what today's chatbots are.",
+     "sources": [
+      {
+       "name": "Google Research",
+       "url": "https://research.google/blog/transformer-a-novel-neural-network-architecture-for-language-understanding/"
+      },
+      {
+       "name": "IBM",
+       "url": "https://www.ibm.com/think/topics/gpt"
+      }
+     ]
+    },
+    {
+     "q": "Did any of the eight go back to Google?",
+     "a": "Yes, one did, for a while. Noam Shazeer returned in 2024, when Google struck a deal with his company, Character.AI. In June 2026 he said he was leaving again, to join OpenAI.",
+     "sources": [
+      {
+       "name": "SiliconANGLE",
+       "url": "https://siliconangle.com/?p=665952"
+      },
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/googles-gemini-co-lead-noam-shazeer-is-leaving-for-openai"
+      }
+     ]
+    },
+    {
+     "q": "What did the eight do after leaving Google?",
+     "a": "Mostly they started companies. Shazeer built Character.AI, a chatbot service. Ashish Vaswani and Niki Parmar started Essential AI, and Jakob Uszkoreit co-founded a biotechnology firm.",
+     "sources": [
+      {
+       "name": "Advisor Perspectives",
+       "url": "https://www.advisorperspectives.com/articles/2023/07/13/ai-superstars-that-google-lost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "game-of-ur",
+   "theme": "Culture and history",
+   "title": "You can still play a board game that is 4,600 years old",
+   "paras": [
+    "In the royal cemetery of Ur, in today's Iraq, the archaeologist Leonard Woolley dug up game boards about 4,600 years old. The finest was inlaid with shell, red stone and deep blue lapis lazuli. Two players raced their pieces along twenty squares, some marked with rosettes.",
+    "A board alone doesn't tell you how to play. The clue was a clay tablet written by a Babylonian scribe in 177 BC, describing a later version. A British Museum curator, Irving Finkel, used it to work out the rules. It is a race game, something like backgammon."
+   ],
+   "image": {
+    "src": "game-of-ur.jpg",
+    "alt": "The inlaid Royal Game of Ur board with round counters around it",
+    "credit": "The board in the British Museum. Wikimedia Commons, CC0",
+    "pos": "50% 40%",
+    "link": "https://commons.wikimedia.org/wiki/File:British_Museum_Royal_Game_of_Ur.jpg",
+    "licence": "CC0"
+   },
+   "sources": [
+    {
+     "abbr": "BM",
+     "name": "The British Museum, on Google Arts & Culture",
+     "note": "Describes the board Woolley found, its materials and its squares.",
+     "url": "https://artsandculture.google.com/asset/the-royal-game-of-ur/MwE2MMZNSKiTwQ"
+    },
+    {
+     "abbr": "GWR",
+     "name": "Guinness World Records",
+     "note": "Says it is the oldest board game with known rules, and how Finkel rebuilt them from tablets.",
+     "url": "https://www.guinnessworldrecords.com/world-records/776335-first-board-game-with-surviving-rules"
+    },
+    {
+     "abbr": "GETT",
+     "name": "J. Paul Getty Museum",
+     "note": "A play-at-home guide: the board and Finkel's simpler version of the rules.",
+     "url": "https://www.getty.edu/education/college/ancient_rome_at_home/pdf/ur_game.pdf"
+    }
+   ],
+   "followups": [
+    {
+     "q": "How do you win the Royal Game of Ur?",
+     "a": "Each player has seven pieces and rolls pyramid-shaped dice. The first to get all seven round the board wins.",
+     "sources": [
+      {
+       "name": "Guinness World Records",
+       "url": "https://www.guinnessworldrecords.com/world-records/776335-first-board-game-with-surviving-rules"
+      }
+     ]
+    },
+    {
+     "q": "Did anyone in India play the Game of Ur?",
+     "a": "A form of it did survive in India. It was played in the Jewish community of Cochin, in Kerala, into modern times.",
+     "sources": [
+      {
+       "name": "The British Museum",
+       "url": "https://artsandculture.google.com/asset/the-royal-game-of-ur/MwE2MMZNSKiTwQ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blood-falls",
+   "theme": "Nature and science",
+   "title": "An Antarctic waterfall runs blood red, and the colour comes from iron",
+   "paras": [
+    "In 1911, a British geologist, Thomas Griffith Taylor, found a red stain pouring from the end of a glacier in Antarctica. It is now called Blood Falls. The water comes out clear and quickly turns red on meeting the air.",
+    "It is very salty water that has been trapped under the ice, possibly for over a million years. In 2023, scientists using powerful microscopes found it is full of tiny iron-rich balls, each about a hundredth the size of a red blood cell. In air, the iron rusts."
+   ],
+   "image": {
+    "src": "blood-falls.jpg",
+    "alt": "A rust-red stain pouring from a white glacier onto a frozen lake",
+    "credit": "Peter Rejcek, US National Science Foundation",
+    "pos": "55% 50%",
+    "link": "https://commons.wikimedia.org/wiki/File:Blood_Falls_by_Peter_Rejcek.jpg",
+    "licence": "Public domain"
+   },
+   "sources": [
+    {
+     "abbr": "JHU",
+     "name": "Johns Hopkins University",
+     "note": "Describes the 1911 discovery and the 2023 finding of iron-rich nanospheres.",
+     "url": "https://hub.jhu.edu/2023/06/26/blood-falls-mystery/"
+    },
+    {
+     "abbr": "CBS",
+     "name": "CBS News",
+     "note": "Reports earlier research on the salty, iron-rich water trapped under the glacier.",
+     "url": "https://www.cbsnews.com/news/antarctica-blood-falls-mystery-solved"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Why doesn't the water under the glacier freeze solid?",
+     "a": "Partly because freezing itself gives off heat. As some water freezes, that heat warms the colder ice around it, so liquid water can survive inside the glacier.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/antarctica-blood-falls-mystery-solved"
+      }
+     ]
+    },
+    {
+     "q": "Why did it take so long to explain the colour of Blood Falls?",
+     "a": "The tiny balls are not crystals, so they aren't minerals, and earlier methods that looked for minerals missed them.",
+     "sources": [
+      {
+       "name": "Johns Hopkins University",
+       "url": "https://hub.jhu.edu/2023/06/26/blood-falls-mystery/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lamborghini-clutch",
+   "theme": "Culture and business",
+   "title": "A tractor maker unhappy with his Ferrari went on to create Lamborghini",
+   "paras": [
+    "After the Second World War, Ferruccio Lamborghini got rich building tractors, partly from leftover military equipment. He could afford fine sports cars, and one was a Ferrari. Its clutch kept giving trouble, and he found it was much like a part used in his tractors, at a far higher price.",
+    "As the story goes, he complained to Enzo Ferrari, who told him a tractor man had no business judging sports cars. In 1963 Lamborghini set up his own car company, hired a former top Ferrari engineer, and put a charging bull on the badge."
+   ],
+   "image": {
+    "src": "lamborghini.jpg",
+    "alt": "A dark blue 1960s Lamborghini coupé in a museum",
+    "credit": "An early Lamborghini. Stahlkocher, CC BY-SA 3.0",
+    "pos": "45% 50%",
+    "link": "https://commons.wikimedia.org/wiki/File:Lamborghini_350_GT.jpg",
+    "licence": "CC BY-SA 3.0"
+   },
+   "disputed": {
+    "title": "What's disputed: did Enzo Ferrari really insult Lamborghini?",
+    "versions": [
+     [
+      "A retired Lamborghini test driver, in Discovery UK,",
+      "says yes: he heard it from Ferruccio himself, though he isn't sure where it happened."
+     ],
+     [
+      "Motor1",
+      "says it can't be proved. There is no independent record of the meeting."
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "abbr": "HIST",
+     "name": "History.com",
+     "note": "Gives the tractor business, the trouble with the Ferrari, the new company and the bull badge.",
+     "url": "https://www.history.com/this-day-in-history/ferruccio-lamborghini-born"
+    },
+    {
+     "abbr": "M1",
+     "name": "Motor1",
+     "note": "Tells the clutch story and says there is no independent record of the confrontation.",
+     "url": "https://motor1.com/features/817109/how-ferrari-and-lamborghini-became-rivals/"
+    },
+    {
+     "abbr": "DUK",
+     "name": "Discovery UK",
+     "note": "Gives the account of a Lamborghini test driver who says Ferruccio told him the story.",
+     "url": "https://www.discoveryuk.com/motoring/ferrari-vs-lamborghini/"
+    },
+    {
+     "abbr": "LAMB",
+     "name": "Lamborghini",
+     "note": "The company's own dates: founded in May 1963, first production car shown in 1964.",
+     "url": "https://www.lamborghini.com/en-en/history/milestones"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Why is there a bull on every Lamborghini?",
+     "a": "Ferruccio Lamborghini's star sign was Taurus, the bull. Many of the cars are named after bulls or bullfighting too, such as the Miura, after a famous breeder.",
+     "sources": [
+      {
+       "name": "History.com",
+       "url": "https://www.history.com/this-day-in-history/ferruccio-lamborghini-born"
+      }
+     ]
+    },
+    {
+     "q": "Who owns Lamborghini now?",
+     "a": "Volkswagen bought it in the late 1990s. Ferruccio had given up the car company in the early 1970s, when his tractor business ran into trouble, and retired to his vineyard.",
+     "sources": [
+      {
+       "name": "History.com",
+       "url": "https://www.history.com/this-day-in-history/ferruccio-lamborghini-born"
+      }
+     ]
+    }
+   ]
+  }
  ]
 ];
