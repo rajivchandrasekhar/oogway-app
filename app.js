@@ -52,7 +52,7 @@ const head = t => esc(t).replace(/\S+-\S+/g, '<span class="nb">$&</span>');
 /* ---------- cards ---------- */
 const cardHTML = (c, i) => `<article data-i="${i}" data-t="${esc(c.theme)}" aria-label="Card ${i + 1} of ${N}"><div class="scr" tabindex="0">${pic(c)}
 <div class="in"><span class="theme">${esc(c.theme)}</span><h2>${head(c.title)}</h2>${c.paras.map(t => `<p>${esc(t)}</p>`).join('')}
-<div class="src"><button class="srcb" data-open="sources"><span class="th">${c.sources.map(s => `<i>${esc(s.abbr)}</i>`).join('')}</span><span>${plural(c.sources.length, 'source')}</span></button>${c.disputed ? '<button class="differ" data-open="sources">Some of this is disputed</button>' : ''}</div>
+<div class="src"><button class="srcb" data-open="sources"><span class="th">${c.sources.map(s => `<i>${esc(s.abbr)}</i>`).join('')}</span><span>${plural(c.sources.length, 'source')}</span></button>${c.disputed ? '<button class="differ" data-open="sources">Where accounts differ</button>' : ''}</div>
 <h3>Where next?<span class="prog"></span></h3><div class="pills">${c.followups.map((f, k) => `<button data-q="${k}">${esc(f.q)}${icon(I.go, 18)}</button>`).join('')}</div></div></div>
 <div class="act"><button aria-pressed="false" data-fb="like">${icon(I.like)}I like this</button><button aria-pressed="false" data-fb="less">${icon(I.less)}Less of this</button></div></article>`;
 const buildDeck = () => {
@@ -309,7 +309,7 @@ const link = (n, u) => `<a href="${esc(u)}" target="_blank" rel="noopener">Open 
 const show = h => { $('sh').innerHTML = h; if (!$('dlg').open) $('dlg').showModal(); $('sh').scrollTop = 0 };
 const close = () => $('dlg').open && $('dlg').close();
 let tt; const toast = m => { $('toast').textContent = m; $('toast').classList.add('on'); clearTimeout(tt); tt = setTimeout(() => $('toast').classList.remove('on'), 4200) };
-const sources = c => (c.disputed ? `<h2 id="dt">${esc(c.disputed.title)}</h2>${c.disputed.versions.map(v => `<p><b>${esc(v[0])}</b> ${esc(v[1])}</p>`).join('')}<h3>Sources for this story</h3>` : '<h2 id="dt">Sources</h2>')
+const sources = c => (c.disputed ? `<h2 id="dt">${esc(c.disputed.title.replace("What's disputed", 'Where accounts differ'))}</h2>${c.disputed.versions.map(v => `<p><b>${esc(v[0])}</b> ${esc(v[1])}</p>`).join('')}<h3>Sources for this story</h3>` : '<h2 id="dt">Sources</h2>')
   + c.sources.map(s => `<div class="s"><b>${esc(s.name)}</b><p>${esc(s.note)}</p>${link(s.name, s.url)}</div>`).join('');
 
 /* ---------- moving between screens ---------- */
