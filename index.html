@@ -20,39 +20,25 @@
 if (!/iPhone|iPad|iPod/.test(navigator.userAgent) && !(/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.head.append(Object.assign(document.createElement('link'), { rel: 'manifest', href: 'manifest.json' }))</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=8">
 </head><body>
 
 <main id="welcome" class="screen">
   <div class="top"><b class="logo">Oogway</b></div>
-  <div class="fan" aria-hidden="true"><i></i><i></i><img src="images/stepwell.jpg" alt=""></div>
+  <div class="peek" id="peek" aria-hidden="true"></div>
   <div class="ticker">
     <ul aria-label="Themes"><li>History</li><li>Science</li><li>Business &amp; tech</li><li>Art</li><li>Culture</li><li>Nature</li></ul>
     <ul aria-hidden="true"><li>History</li><li>Science</li><li>Business &amp; tech</li><li>Art</li><li>Culture</li><li>Nature</li></ul>
   </div>
   <div class="foot">
-    <h1 tabindex="-1">Learn interesting stuff daily</h1>
-    <p>Seven short stories worth your time, every day.</p>
+    <h1 tabindex="-1">Learn 7 cool stuff a day, every day</h1>
+    <p>Take a break from mindless scrolling. oogway promises content worth your time, no AI slop</p>
     <form id="enter">
-      <label for="code">Invite code</label>
-      <input id="code" autocomplete="off" autocapitalize="none" autocorrect="off" aria-describedby="err" spellcheck="false" required>
-      <button class="cta" id="enterb">Continue</button>
+      <input id="code" aria-label="Invite code" placeholder="Invite code" autocomplete="off" autocapitalize="none" autocorrect="off" aria-describedby="err" spellcheck="false" required>
+      <button class="cta" id="enterb">See today's 7</button>
       <p id="err" role="alert"></p>
     </form>
     <p class="note">This is a small test. We can see which cards you open, how long you spend and what you tap, along with your name. We only use it to improve Oogway.</p>
-  </div>
-</main>
-
-<main id="goal" class="screen" hidden>
-  <div class="top"><b class="logo">Oogway</b></div>
-  <div class="mid">
-    <h1 tabindex="-1">How long would you like to spend each day?</h1>
-    <div class="big" id="goalring"></div>
-    <div class="opts" id="opts" role="group" aria-label="Minutes a day"></div>
-  </div>
-  <div class="foot">
-    <button class="cta" id="setgoal">Set my goal</button>
-    <p class="note">You can change this in My activity.</p>
   </div>
 </main>
 
@@ -88,5 +74,5 @@ if (!/iPhone|iPad|iPod/.test(navigator.userAgent) && !(/Macintosh/.test(navigato
 <script src="cards.js"></script>
 <script src="logic.js?v=5"></script>
 <script src="sync.js"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=9"></script>
 </body></html>
