@@ -3,7 +3,6 @@
 // Nothing in here reads the clock: the caller passes the time in, and dayOf(time, zone) gives 'YYYY-MM-DD'.
 var Logic = (function () {
   var N = 7;                    // cards in a set
-  var TOTAL = 7;                // sets in the whole test
   var LIVE_GAP = 30 * 60000;    // reading that runs past midnight still counts for the day it began, up to a pause this long
 
   function begin(t, zone) { return { v: 1, start: t, tz: zone, goal: 3, sets: [], cards: {}, days: {}, wait: {}, dev: {} }; }
@@ -15,12 +14,12 @@ var Logic = (function () {
   function open(s, t, ready, dayOf) {
     var d = dayOf(t, s.tz), l = last(s);
     if (l && d <= l.d) return false;
-    if (s.sets.length < Math.min(ready, TOTAL)) { s.sets.push({ d: d, last: t, on: [] }); return true; }
-    if (s.sets.length < TOTAL) s.wait[d] = 1;
+    if (s.sets.length < ready) { s.sets.push({ d: d, last: t, on: [] }); return true; }
+    s.wait[d] = 1;
     return false;
   }
-  // 'today': the newest set belongs to this day. 'waiting': the next set isn't ready. 'done': there are no more sets.
-  function phase(s, d) { var l = last(s); return l && l.d >= d ? 'today' : s.sets.length >= TOTAL ? 'done' : 'waiting'; }
+  // 'today': the newest set belongs to this day. 'waiting': the next set isn't ready. There is no last set.
+  function phase(s, d) { var l = last(s); return l && l.d >= d ? 'today' : 'waiting'; }
 
   // One thing the friend did: k is what, c the card, n the card's set, v a detail, t the time.
   function apply(s, e, dayOf) {
@@ -58,5 +57,5 @@ var Logic = (function () {
     return { opened: days.length, completed: s.sets.filter(function (x) { return x.on.length >= N; }).length,
       minutes: days.length ? Math.round(secs / 6 / days.length) / 10 : 0, back: back, met: back >= 3 };
   }
-  return { N: N, TOTAL: TOTAL, begin: begin, open: open, phase: phase, apply: apply, last: last, addDays: addDays, setOn: setOn, complete: complete, streak: streak, summary: summary };
+  return { N: N, begin: begin, open: open, phase: phase, apply: apply, last: last, addDays: addDays, setOn: setOn, complete: complete, streak: streak, summary: summary };
 })();

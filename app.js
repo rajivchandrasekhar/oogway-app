@@ -103,14 +103,44 @@ const addHome = async () => {
 };
 document.addEventListener('click', e => { if (e.target.closest('[data-add]')) addHome() });
 
+// Are the cards for this friend's next day in the app yet?
+const nextReady = () => ready() > S().sets.length;
+
+/* ---------- a new personal best ---------- */
+// The newest day of cards has just made the streak longer than any before it. Returns that length, or 0.
+const newBest = () => {
+  const s = S(), d = Logic.last(s).d;
+  if (d !== Sync.today() || !Logic.complete(s, d)) return 0;
+  const run = Logic.streak(s, d), before = Math.max(0, ...s.sets.filter(x => x.d < d && x.on.length >= N).map(x => Logic.streak(s, x.d)));
+  return run > before ? run : 0;
+};
+// Shown once for each record on this phone, a moment after the screen behind it has settled.
+const cheered = () => { try { return localStorage.getItem('oogway:best:' + Sync.code) === Logic.last(S()).d } catch { return false } };
+let cheering;
+const cheer = () => {
+  clearTimeout(cheering);
+  cheering = setTimeout(() => {
+    const n = S() && newBest();
+    if (!n || cheered() || document.hidden || $('dlg').open || $('cheer').open || !['feed', 'activity'].includes(ui.screen) || (ui.screen === 'feed' && ui.cur !== N)) return;
+    try { localStorage.setItem('oogway:best:' + Sync.code, Logic.last(S()).d) } catch {}
+    $('cheern').textContent = n;
+    $('cheerp').textContent = n === 1 ? "That's your first day done, and your first personal best." : `${n} days in a row. That's your longest streak yet.`;
+    // Paper pieces thrown out from the number.
+    $('bits').innerHTML = [...Array(36)].map((_, i) => {
+      const a = i / 36 * 2 * Math.PI, r = 90 + (i * 47) % 90;
+      return `<i style="--x:${Math.round(Math.cos(a) * r)}px;--y:${Math.round(Math.sin(a) * r)}px;--t:${(i * 53) % 360}deg;--c:${['var(--link)', '#d9a441', '#c8643c', 'var(--rail)'][i % 4]};--d:${250 + (i % 6) * 40}ms"></i>`;
+    }).join('');
+    $('cheer').showModal();
+  }, 500);
+};
 const drawEnd = () => {
-  const n = readCount(), old = ui.view < latest(), met = !old && S().sets[ui.view].on.length >= N, final = S().sets.length === Logic.TOTAL;
+  const n = readCount(), old = ui.view < latest(), met = !old && S().sets[ui.view].on.length >= N;
   const next = CARDS.findIndex((_, i) => !isRead(i)), more = `<button class="cta" data-pos="${next}">Go to card ${next + 1}</button>`;
   const [h, p, b] = old ? [n === N ? 'You have read all seven' : `${N - n} still to finish`, "These are an earlier day's cards.", '<button class="cta" data-today>Go to today\'s cards</button>']
     : newDay() ? ['A new day has started', met ? 'You finished all seven.' : 'You can still finish these cards later, from My activity.', '<button class="cta" data-today>Open today\'s cards</button>']
-    : met && final ? ["That's all seven, and the last set", 'Today is complete, and so is this test. Thank you for reading. Every card stays here to reread.', '<button class="cta" data-go="activity">See my activity</button>']
-    : met ? ["That's today's seven", '<b>Come back tomorrow.</b> Seven new cards will be waiting.', '<button class="cta" data-go="activity">See my activity</button>' + nudge()]
+    : met ? ["That's today's seven", nextReady() ? '<b>Come back tomorrow.</b> Seven new cards will be waiting.' : '<b>More cards are on their way.</b> Check back tomorrow.', '<button class="cta" data-go="activity">See my activity</button>' + nudge()]
     : [`${N - n} still to finish`, 'Scroll to the bottom of each card to complete today.', more];
+  if (met && ui.cur === N) cheer();
   $('end').innerHTML = `<div class="big">${ring(N, n, 7)}<div>${n === N ? icon(I.tick, 44) : `<b>${n}</b>of ${N}`}</div></div><h2>${h}</h2><p>${p}</p>${b}`;
 };
 
@@ -149,7 +179,7 @@ const checkBottom = i => {
   if (el.scrollTop + el.clientHeight < el.scrollHeight - 8) return;
   const set = S().sets[ui.view], before = set.on.length;
   log('read', '', '', i); marks(i); drawRing(); drawPos();
-  if (before < N && set.on.length >= N) { waiting = 'All seven cards read. This day counts towards your streak.'; tell() }
+  if (before < N && set.on.length >= N && !(newBest() && !cheered())) { waiting = 'All seven cards read. This day counts towards your streak.'; tell() }
 };
 // Shows what is already saved for a card: opened follow-ups, like or less, and whether it was read.
 const marks = i => {
@@ -161,7 +191,7 @@ const marks = i => {
 $('next').onclick = () => goTo(ui.cur + 1);
 $('prev').onclick = () => goTo(ui.cur - 1);
 addEventListener('keydown', e => {
-  if (ui.screen !== 'feed' || $('dlg').open) return;
+  if (ui.screen !== 'feed' || $('dlg').open || $('cheer').open) return;
   if (e.key === 'ArrowRight') goTo(ui.cur + 1);
   if (e.key === 'ArrowLeft') goTo(ui.cur - 1);
 });
@@ -208,34 +238,65 @@ const drawGoal = () => {
 };
 const drawRing = () => $('ring').innerHTML = ring(N, readCount(), 13);
 const dayName = (d, long) => new Date(d + 'T12:00Z').toLocaleDateString('en-GB', { weekday: 'short', timeZone: 'UTC', ...(long && { day: 'numeric', month: 'short' }) });
+/* A history that never ends: one panel for each calendar week since they joined, swiped like Screen Time. */
+const weekday = d => (new Date(d + 'T12:00Z').getUTCDay() + 6) % 7;          // Monday is 0
+const short = d => new Date(d + 'T12:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const minsOn = d => (S().days[d]?.s || 0) / 60;
+const cardsOn = d => Object.values(S().cards).filter(c => c.r && Sync.dayOf(c.r, S().tz) === d).length;
+const opened = d => !!S().days[d]?.o;
+// Every date from the first to the last, both included.
+const span = (a, b) => { const out = []; for (let d = a; d <= b; d = Logic.addDays(d, 1)) out.push(d); return out };
+const bestStreak = (start, today) => Math.max(0, ...span(start, today).filter(d => Logic.complete(S(), d)).map(d => Logic.streak(S(), d)));
+const weekPanel = (monday, n, of, start, today) => {
+  const days = span(monday, Logic.addDays(monday, 6)), mine = days.filter(d => d >= start && d <= today);
+  const total = mine.reduce((a, d) => a + minsOn(d), 0), avg = total / mine.length, top = Math.max(1, ...mine.map(minsOn));
+  const title = n === of - 1 ? 'This week' : `${short(monday)} to ${short(days[6])}`;
+  const arrow = (step, label, d, off) => `<button data-week="${step}" aria-label="${label}" ${off ? 'disabled' : ''}>${icon(d, 18)}</button>`;
+  const bar = d => {
+    const on = d >= start && d <= today, m = on ? minsOn(d) : 0, ok = on && Logic.complete(S(), d);
+    const is = !on ? '' : `${plural(cardsOn(d), 'card')}, ${mins(m)}`;
+    return `<div class="${ok ? 'ok' : ''} ${d === today ? 'now' : ''} ${on ? '' : 'off'}" ${on ? `role="img" aria-label="${dayName(d, true)}: ${is}"` : 'aria-hidden="true"'}><i><u style="height:${m || ok ? Math.max(ok ? 22 : 4, m / top * 100) : 0}%">${ok ? icon(I.tick, 16) : ''}</u></i><span>${dayName(d).slice(0, 1)}</span></div>`;
+  };
+  return `<div class="wk" data-n="${n}"><div class="wkhead">${arrow(-1, 'Earlier week', 'M15 6l-6 6 6 6', !n)}<h2>${title}</h2>${arrow(1, 'Later week', 'M9 6l6 6-6 6', n === of - 1)}</div>
+<b class="avg">${mins(avg)}</b><span class="sub">daily average</span>
+<div class="bars">${avg ? `<s style="bottom:calc(24px + ${avg / top} * (100% - 24px))"></s>` : ''}${days.map(bar).join('')}</div>
+<p class="tot"><span><b>${mine.filter(opened).length}</b> of ${mine.length} days</span><span><b>${mine.reduce((a, d) => a + cardsOn(d), 0)}</b> cards</span><span><b>${mins(total)}</b> in all</span></p></div>`;
+};
+const pastWeeks = (start, today) => {
+  const first = Logic.addDays(start, -weekday(start)), mondays = span(first, today).filter((_, i) => !(i % 7));
+  return `<section class="history"><div class="weeks" id="weeks">${mondays.map((m, n) => weekPanel(m, n, mondays.length, start, today)).join('')}</div>
+<p class="note">${mondays.length > 1 ? 'Swipe for earlier weeks. ' : ''}A tick means all ${N} cards were read that day.</p></section>`;
+};
+// Which week is on show, counted back from this one, so a redraw doesn't jump.
+let back_ = 0;
+const showWeek = smooth => { const w = $('weeks'), n = w.children.length - 1 - back_; w.scrollTo({ left: n * w.clientWidth, behavior: smooth ? 'smooth' : 'auto' }) };
 const drawActivity = () => {
   const s = S(), today = Sync.today(), start = s.sets[0].d, when = d => d === today ? 'Today' : d === Logic.addDays(today, -1) ? 'Yesterday' : dayName(d, true);
   const run = Logic.streak(s, today), done = Logic.complete(s, today), phase = Logic.phase(s, today), had = s.sets.some(x => x.on.length >= N);
   const left = N - (Logic.setOn(s, today)?.on.length || 0), some = `${left} more ${left === 1 ? 'card' : 'cards'} today`;
   const all = Object.values(s.cards).filter(c => c.r).length;
-  const [h, p] = phase === 'done' ? [`${plural(all, 'card')} read`, 'That was the last set. Every card stays here to reread.']
-    : [run ? `${plural(run, 'day')} in a row` : had ? 'Your streak has ended' : 'Start your streak',
-      phase === 'waiting' ? `New cards are on their way.${run ? " Your streak won't end because of this." : ''}` : done ? 'Today is complete.' : run ? `${some} ${left === 1 ? 'makes' : 'make'} it ${run + 1}.` : had ? `${some} ${left === 1 ? 'starts' : 'start'} a new one.` : `${some} and it begins.`];
-  // Seven days: the first week from the day they started, then the last seven.
-  const from = start > Logic.addDays(today, -6) ? start : Logic.addDays(today, -6), days = [...Array(7)].map((_, i) => Logic.addDays(from, i));
-  const past = days.filter(d => d <= today), avg = past.reduce((a, d) => a + (s.days[d]?.s || 0), 0) / 60 / past.length;
+  const h = run ? `${plural(run, 'day')} in a row` : had ? 'Your streak has ended' : 'Start your streak';
+  const p = done ? `Today is done. ${nextReady() ? 'Come back tomorrow for seven new cards.' : 'More cards are on their way.'}`
+    : phase === 'waiting' ? `New cards are on their way.${run ? " Your streak won't end because of this." : ''}` : run ? `${some} ${left === 1 ? 'makes' : 'make'} it ${run + 1}.` : had ? `${some} ${left === 1 ? 'starts' : 'start'} a new one.` : `${some} and it begins.`;
+  // The last ten days, or every day since they joined if that is fewer.
+  const age = span(start, today).length, recent = span(age > 10 ? Logic.addDays(today, -9) : start, today), used = recent.filter(opened).length;
+  const lately = age < 2 ? '' : `<p class="lately">You've opened Oogway on <b>${used} of the last ${recent.length} days</b>.</p>`;
   const at = {}; window.DAYS.forEach((set, n) => n < s.sets.length && set.forEach((c, i) => at[c.id] = { c, n, i }));
   const rows = Object.values(at), unread = rows.filter(r => s.sets[r.n].d < today && !s.cards[r.c.id]?.r);
   const seen = rows.filter(r => s.cards[r.c.id]?.o && (!ui.liked || s.cards[r.c.id].fb === 'like')).sort((a, b) => s.cards[b.c.id].o - s.cards[a.c.id].o);
   const row = (r, d) => `<button class="lrn" data-set="${r.n}" data-card="${r.i}">${esc(r.c.title)}<span>${when(d)}, ${esc(r.c.theme)}</span></button>`;
-  const nth = s.sets.length, over = nth >= Logic.TOTAL, fin = done && phase === 'today';
-  const top = !fin ? `<h1 tabindex="-1">${h}</h1><p>${p}</p>`
-    : `<h1 tabindex="-1">Day ${nth} complete</h1><p>${over ? 'That was the last day. Thank you for reading.' : `<b>${Logic.TOTAL - nth} more to go.</b> Come back tomorrow for seven new cards.`}</p><div class="days7" aria-hidden="true">${[...Array(Logic.TOTAL)].map((_, i) => `<i class="${s.sets[i]?.on.length >= N ? 'on' : ''}"></i>`).join('')}</div>`;
-  $('act').innerHTML = `${top}${nudgeRow()}
-<section><div class="week">${days.map(d => { const x = Logic.setOn(s, d), n = x?.on.length || 0, m = (s.days[d]?.s || 0) / 60; return `<div class="${n >= N ? 'ok' : ''} ${d === today ? 'now' : d > today ? 'soon' : ''}"><i>${n >= N ? icon(I.tick, 18) : ''}<u style="height:${n / N * 100}%"></u></i>${d === today ? 'Today' : dayName(d)}<span>${x ? `${n}/${N}` : '&ndash;'}</span><span>${d > today ? '&nbsp;' : `${Math.round(m * 10) / 10}m`}</span></div>` }).join('')}</div>
-<p class="note">Under each day: cards read, then time spent. A day is complete when all ${N} cards are read that day.</p></section>
-<div class="two"><section><b>${all}</b><span>${all === 1 ? 'card' : 'cards'} read so far</span></section>
-<section><b>${mins(avg)}</b><span>average a day this week</span></section></div>
+  $('act').innerHTML = `<h1 tabindex="-1">${h}</h1><p>${p}</p>${lately}${nudgeRow()}
+${pastWeeks(start, today)}
+<div class="two"><section><b>${bestStreak(start, today)}</b><span>longest streak, in days</span></section>
+<section><b>${all}</b><span>${all === 1 ? 'card' : 'cards'} read so far</span></section></div>
 <section class="goalrow"><span>Your goal: <b>${s.goal} minutes a day</b></span><button data-go="goal">Change</button></section>
 ${unread.length ? `<section><h2>Still to finish <small>${plural(unread.length, 'card')}</small></h2><p class="note" style="text-align:start;margin:0 0 6px">From earlier days. Reading these won't change your streak.</p><div class="list" tabindex="0" role="group" aria-label="Cards still to finish">${unread.map(r => row(r, s.sets[r.n].d)).join('')}</div></section>` : ''}
 <section><h2>What you've learned so far <small>${plural(seen.length, 'card')}</small></h2>
 <div class="filter" role="group" aria-label="Show">${[['all', 'All'], ['liked', 'Liked']].map(([k, n]) => `<button id="f-${k}" data-filter="${k}" aria-pressed="${ui.liked === (k === 'liked')}">${n}</button>`).join('')}</div>
 ${seen.length ? `<div class="list" id="learned" tabindex="0" role="group" aria-label="Cards you have opened">${seen.map(r => row(r, Sync.dayOf(s.cards[r.c.id].o, s.tz))).join('')}</div>` : `<div class="lrn" style="color:var(--soft);font-weight:400">${ui.liked ? 'No liked cards yet. Tap "I like this" on a card to keep it here.' : 'The cards you open will be listed here.'}</div>`}</section>`;
+  if (done) cheer();
+  showWeek();
+  $('weeks').onscrollend = () => { const w = $('weeks'); back_ = w.children.length - 1 - Math.round(w.scrollLeft / w.clientWidth) };
   // Long lists show two cards and part of the third, and scroll inside their own box.
   $('act').querySelectorAll('.list').forEach(l => {
     if (l.children.length > 3) { l.style.height = `${l.children[2].offsetTop - l.children[0].offsetTop + l.children[2].offsetHeight * .6}px`; l.classList.add('long') }
@@ -256,7 +317,7 @@ const go = (s, focus = true) => {
   close(); keepTime(); $('toast').classList.remove('on'); ui.screen = s;
   document.querySelectorAll('.screen').forEach(m => m.hidden = m.id !== s);
   if (s === 'goal') { goal = S().goal; drawGoal() }
-  if (s === 'activity') drawActivity();
+  if (s === 'activity') { back_ = 0; drawActivity() }
   if (s === 'feed') { drawRing(); goTo(ui.cur); if (!ui.hinted) hint() }
   $(s).scrollTop = 0;
   if (focus) $(s).querySelector('h1')?.focus({ preventScroll: true });
@@ -301,7 +362,6 @@ const loadCards = () => new Promise(done => {
 const route = () => {
   const phase = Logic.phase(S(), Sync.today()), mine = '<button class="txt" data-go="activity">My activity</button>';
   if (phase === 'waiting') return say('New cards are on their way', "The next seven aren't ready yet. Please check back a little later. This won't end your streak.", `<button class="cta" data-today>Check again</button>${mine}`);
-  if (phase === 'done') return say("You've reached the end", 'That was the last set in this test. Thank you for reading. Every card stays here to reread.', '<button class="cta" data-go="activity">See my cards</button>');
   showSet(latest());
 };
 let opening = false, lost = false;
@@ -343,6 +403,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   const d = b.dataset, c = CARDS[ui.cur];
   if (d.goal) { goal = +d.goal; drawGoal(); $('g' + goal).focus() }
+  if (d.week) { back_ -= +d.week; showWeek(true) }
   if (d.go) { if (d.go === 'activity') Sync.log('tap', 0, '', 'My activity'); go(d.go) }
   if ('today' in d) goToday();
   if (d.filter) { ui.liked = d.filter === 'liked'; if (ui.liked) Sync.log('tap', 0, '', 'Liked filter'); drawActivity(); $('f-' + d.filter).focus({ preventScroll: true }) }
@@ -368,6 +429,7 @@ $('enter').onsubmit = async e => {
 };
 $('setgoal').onclick = () => { const first = !Object.keys(S().cards).length; Sync.log('goal', 0, '', goal); first ? showSet(latest()) : go('activity') };
 $('x').onclick = close;
+$('cheerb').onclick = () => $('cheer').close();
 $('dlg').addEventListener('click', e => { if (e.target === $('dlg')) close() });
 
 /* ---------- time ---------- */
