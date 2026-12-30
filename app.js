@@ -44,7 +44,7 @@ const ring = (goal, done, w) => {
     return `<path class="r0" d="${d}"/>` + (f ? `<path class="r1" pathLength="100" stroke-dasharray="${f * 100} 200" d="${d}"/>` : '');
   }).join('') + '</svg>';
 };
-const pic = c => `<figure><img src="images/${esc(c.image.src)}" alt="${esc(c.image.alt)}" style="object-position:${esc(c.image.pos)}" draggable="false"><figcaption>${esc(c.image.credit)}</figcaption></figure>`;
+const pic = c => `<figure><img src="images/${esc(c.image.src)}" alt="${esc(c.image.alt)}" style="object-position:${esc(c.image.pos)}" draggable="false">${c.image.credit ? `<figcaption>${esc(c.image.credit)}</figcaption>` : ''}</figure>`;
 // Keeps hyphenated words in a title on one line.
 const head = t => esc(t).replace(/\S+-\S+/g, '<span class="nb">$&</span>');
 

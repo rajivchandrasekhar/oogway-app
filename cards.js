@@ -208,7 +208,8 @@ window.DAYS = [
    "image": {
     "src": "hermes.jpg",
     "alt": "An orange Hermès box with dark brown edges, tied with a brown ribbon, in front of a plain cream box",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "50% 55%",
     "link": "",
     "licence": "Made for Oogway to look like the real box"
@@ -296,7 +297,8 @@ window.DAYS = [
    "image": {
     "src": "excite-google.jpg",
     "alt": "Two late-1990s computer screens side by side, one showing the Excite home page and logo, the other the Google logo and search box",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "50% 45%",
     "link": "",
     "licence": "Made for Oogway"
@@ -472,7 +474,8 @@ window.DAYS = [
    "image": {
     "src": "et-sweets.jpg",
     "alt": "A box of Reese's Pieces at night, with a trail of orange, yellow and brown sweets leading to a lit doorway",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "50% 55%",
     "link": "",
     "licence": "Made for Oogway"
@@ -560,7 +563,8 @@ window.DAYS = [
    "image": {
     "src": "greek-computer.jpg",
     "alt": "Corroded bronze gearwheels, one of them large with four spokes, set in a rough green lump",
-    "credit": "AI-generated image, based on the real fragments",
+    "credit": "",
+    "ai": true,
     "pos": "50% 45%",
     "link": "",
     "licence": "Made for Oogway"
@@ -924,7 +928,8 @@ window.DAYS = [
    "image": {
     "src": "gmail-invite.jpg",
     "alt": "A white envelope with a red wax seal, holding a card that says You’re invited to open an account on Gmail, beside a desk calendar showing 1 April 2004",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "45% 60%",
     "link": "",
     "licence": "Made for Oogway"
@@ -1102,7 +1107,8 @@ window.DAYS = [
    "image": {
     "src": "titanic-saved.jpg",
     "alt": "An old newspaper, The Evening Sun, on a wooden desk beside a brass telegraph key. The headline says All saved from the Titanic after collision",
-    "credit": "AI-generated image, using the real headline",
+    "credit": "",
+    "ai": true,
     "pos": "40% 22%",
     "link": "",
     "licence": "Made for Oogway"
@@ -1194,7 +1200,8 @@ window.DAYS = [
    "image": {
     "src": "gyan-chaupar.jpg",
     "alt": "An old Indian cloth game board with painted snakes and ladders, squares labelled in Hindi, wooden playing pieces and cowrie shells",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "50% 60%",
     "link": "",
     "licence": "Made for Oogway, based on Jain and Vaishnava boards"
@@ -1282,7 +1289,8 @@ window.DAYS = [
    "image": {
     "src": "ramanujan-1729.jpg",
     "alt": "The back of a glossy black vintage taxi with a white number plate reading 1729, beside a lit brass lamp",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "50% 45%",
     "link": "",
     "licence": "Made for Oogway"
@@ -1370,7 +1378,8 @@ window.DAYS = [
    "image": {
     "src": "moon-bat-people.jpg",
     "alt": "Dark figures of people with bat wings flying across a large full moon",
-    "credit": "AI-generated image. Moon: NASA",
+    "credit": "Moon: NASA",
+    "ai": true,
     "pos": "50% 50%",
     "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861",
     "licence": "Made for Oogway; Moon image NASA, public domain"
@@ -1654,7 +1663,8 @@ window.DAYS = [
    "image": {
     "src": "android-cameras.jpg",
     "alt": "A silver digital camera from the 2000s beside a modern smartphone showing a grid of apps",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "50% 55%",
     "link": "",
     "licence": "Made for Oogway"
@@ -1736,7 +1746,8 @@ window.DAYS = [
    "image": {
     "src": "nehru-letters.jpg",
     "alt": "A handwritten letter beginning 'My dear Indira', an envelope addressed to Indira Nehru in Mussoorie, a smooth pebble and a jagged stone",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "50% 45%",
     "link": "",
     "licence": "Made for Oogway"
@@ -1934,7 +1945,8 @@ window.DAYS = [
    "image": {
     "src": "eiffel-1888.jpg",
     "alt": "The half-built Eiffel Tower with cranes on top and wooden scaffolding between its legs, in the style of an old photograph",
-    "credit": "AI-generated image of the tower in 1888",
+    "credit": "",
+    "ai": true,
     "pos": "50% 40%",
     "link": "",
     "licence": "Made for Oogway"
@@ -2028,7 +2040,8 @@ window.DAYS = [
    "image": {
     "src": "red-mms.jpg",
     "alt": "A heap of orange, yellow, brown, green and tan M&M's with a single red one on top",
-    "credit": "AI-generated image",
+    "credit": "",
+    "ai": true,
     "pos": "55% 40%",
     "link": "",
     "licence": "Made for Oogway"
@@ -2130,7 +2143,8 @@ window.DAYS = [
    "image": {
     "src": "spy-film.jpg",
     "alt": "A gold capsule hanging from an orange and white parachute above the clouds, with a silver plane behind it trailing hooks",
-    "credit": "AI-generated image of the 1960 catch",
+    "credit": "",
+    "ai": true,
     "pos": "42% 50%",
     "link": "",
     "licence": "Made for Oogway"
@@ -2304,7 +2318,8 @@ window.DAYS = [
    "image": {
     "src": "bombay-films.jpg",
     "alt": "An audience in turbans and hats, seen from behind, watching a black-and-white film of a steam train on a screen",
-    "credit": "AI-generated image with a real Lumière film still",
+    "credit": "Film still: Lumière",
+    "ai": true,
     "pos": "50% 45%",
     "link": "https://archive.org/details/ciotatstation-4k",
     "licence": "Made for Oogway; film still by the Lumière brothers, 1896, public domain"
@@ -2502,7 +2517,8 @@ window.DAYS = [
    "image": {
     "src": "mohun-bagan.jpg",
     "alt": "An old brown leather football with laces, resting on grass in front of a goal",
-    "credit": "AI-generated image of a ball of the period",
+    "credit": "",
+    "ai": true,
     "pos": "30% 60%",
     "link": "",
     "licence": "Made for Oogway"
