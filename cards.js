@@ -3040,5 +3040,430 @@ window.DAYS = [
     }
    ]
   }
+ ],
+ [
+  {
+   "id": "gujarat-egypt",
+   "theme": "Art and history",
+   "title": "Medieval Gujarat's printed cotton survives today thanks to Egypt's dry sands",
+   "paras": [
+    "Around 700 years ago, craftworkers in Gujarat were printing cotton with carved wooden blocks, in deep reds and indigo blues. Ships carried it across the Arabian Sea and up the Red Sea to Egypt, where people used it for clothes, pillow covers and burial cloths.",
+    "Cotton rots quickly in India's monsoon damp. But around Fustat, the old city of Cairo, worn-out textiles were thrown on rubbish heaps or buried, and the dry ground preserved them. So some of the best evidence of this great Indian craft was dug up in Egypt."
+   ],
+   "image": {
+    "src": "fustat-cotton.jpg",
+    "alt": "A worn fragment of cotton printed with two red and blue circles",
+    "credit": "Indian cotton found in Egypt, 1100s or 1200s. Cooper Hewitt, CC0",
+    "pos": "50% 50%",
+    "link": "https://collection.cooperhewitt.org/",
+    "licence": "CC0"
+   },
+   "sources": [
+    {
+     "abbr": "MET",
+     "name": "The Metropolitan Museum of Art",
+     "note": "Explains the trade, how the cloth was dyed and used, and why it lasted in Egypt and not in Asia's wet climates.",
+     "url": "https://www.metmuseum.org/essays/red-sea-textile-trade"
+    },
+    {
+     "abbr": "ASH",
+     "name": "Ashmolean Museum, Oxford",
+     "note": "Describes its Indian block-printed pieces found in Egypt, with radiocarbon dates from about 1010 to 1690.",
+     "url": "https://jameelcentre.ashmolean.org/collection/7/10236/10319"
+    }
+   ],
+   "followups": [
+    {
+     "q": "How do we know Gujarat traded with Egypt?",
+     "a": "Merchants' own papers. Thousands of documents kept in a Cairo synagogue record trade between Gujarat and Egypt from the 10th to the 13th century.",
+     "sources": [
+      {
+       "name": "The Metropolitan Museum of Art",
+       "url": "https://www.metmuseum.org/essays/red-sea-textile-trade"
+      }
+     ]
+    },
+    {
+     "q": "How did Gujarat's dyers make the blue patterns?",
+     "a": "By keeping parts of the cloth away from the dye. They printed a coating on those areas before dipping the cotton in indigo, so the pattern stayed white against blue.",
+     "sources": [
+      {
+       "name": "The Metropolitan Museum of Art",
+       "url": "https://www.metmuseum.org/essays/red-sea-textile-trade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "allahabad-airmail",
+   "theme": "History and technology",
+   "title": "The world's first official airmail flew out of Allahabad in 1911",
+   "paras": [
+    "On 18 February 1911, during the Kumbh Mela, a French pilot, Henri Pequet, took off from Allahabad in a small biplane with about 6,500 letters and cards. He flew across the river to Naini, roughly 10 km away, and was there within minutes.",
+    "A huge crowd watched. The plane had arrived from England in crates, for a series of flying demonstrations at a trade fair. The mail was marked with a special design showing an aeroplane, and the airmail fee went to a students' hostel."
+   ],
+   "image": {
+    "src": "airmail-route.jpg",
+    "alt": "A drawing of a biplane flying from Allahabad across a river to Naini",
+    "credit": "The first flight, about 10 km. Drawing by Oogway",
+    "pos": "50% 50%",
+    "link": "",
+    "licence": "Made for Oogway"
+   },
+   "disputed": {
+    "title": "What's disputed: was this really the first airmail flight by plane?",
+    "versions": [
+     [
+      "Guinness World Records",
+      "says yes, it was the first official one."
+     ],
+     [
+      "The Smithsonian's Air & Space magazine",
+      "calls it one of the first, and notes a flight carrying mail in California a day earlier."
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "abbr": "PIB",
+     "name": "Press Information Bureau, Government of India",
+     "note": "Gives the date, the Kumbh Mela setting, the crowd, the special mark and where the fee went.",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2104087"
+    },
+    {
+     "abbr": "GWR",
+     "name": "Guinness World Records",
+     "note": "Records it as the first official airmail flight: 6,500 letters and cards, about 10 km.",
+     "url": "https://www.guinnessworldrecords.com/world-records/106718-first-airmail-flight"
+    },
+    {
+     "abbr": "SMTH",
+     "name": "Smithsonian's Air & Space magazine",
+     "note": "Describes the flight and Pequet's memory of it, and calls it one of the first airmail flights.",
+     "url": "https://www.smithsonianmag.com/air-space-magazine/when-airmail-hazards-included-buffalo-150365814/"
+    }
+   ],
+   "followups": [
+    {
+     "q": "What did the pilot remember about the flight?",
+     "a": "The buffaloes. Pequet also said he flew over the Ganga before landing, and feared its crocodiles more than a soaking.",
+     "sources": [
+      {
+       "name": "Smithsonian Air & Space",
+       "url": "https://www.smithsonianmag.com/air-space-magazine/when-airmail-hazards-included-buffalo-150365814/"
+      }
+     ]
+    },
+    {
+     "q": "How much did it cost to send a letter on that plane?",
+     "a": "A special fee of six annas. The money went to the Oxford and Cambridge hostel in Allahabad.",
+     "sources": [
+      {
+       "name": "Press Information Bureau",
+       "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2104087"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pluto-name",
+   "theme": "Science and history",
+   "title": "An 11-year-old girl gave Pluto its name over breakfast",
+   "paras": [
+    "On 14 March 1930, Venetia Burney, aged 11, was having breakfast in England. Her grandfather, a retired librarian, read out the news that a new planet had been found, and it had no name yet. She suggested Pluto, after the Roman god of the underworld.",
+    "Her grandfather mentioned it to an Oxford astronomer, who sent it by telegram to the American observatory that had made the discovery. Other names were in the running, including Minerva and Zeus. In May, the observatory's astronomers chose Venetia's."
+   ],
+   "image": {
+    "src": "pluto.jpg",
+    "alt": "Pluto seen from the New Horizons spacecraft, with its pale heart-shaped plain",
+    "credit": "Pluto, photographed in 2015. NASA",
+    "pos": "50% 50%",
+    "link": "https://images.nasa.gov/details/PIA19857",
+    "licence": "Public domain"
+   },
+   "sources": [
+    {
+     "abbr": "NASA",
+     "name": "NASA",
+     "note": "Gives Venetia's age, the date, the breakfast and how the name reached the observatory.",
+     "url": "https://science.nasa.gov/people/venetia-burney-phair/"
+    },
+    {
+     "abbr": "SMTH",
+     "name": "Smithsonian magazine",
+     "note": "Adds the other names suggested and the vote in May 1930.",
+     "url": "https://www.smithsonianmag.com/smart-news/how-pluto-got-its-name-180955912/"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Had anyone else in Venetia's family named something in space?",
+     "a": "Yes. Her great-uncle Henry Madan, a science teacher at Eton, suggested the names of both moons of Mars, Phobos and Deimos, in 1878.",
+     "sources": [
+      {
+       "name": "ICAEW Library",
+       "url": "https://www.icaew.com/library/historical-resources/biographies-a-to-z/venetia-phair"
+      },
+      {
+       "name": "The Jerusalem Post",
+       "url": "https://www.jpost.com/health-and-sci-tech/science-and-environment/87-year-old-british-woman-recalls-when-she-named-pluto"
+      }
+     ]
+    },
+    {
+     "q": "Did anything on a spacecraft carry Venetia's name?",
+     "a": "Yes. NASA's New Horizons, which flew past Pluto in 2015, carries a dust-measuring instrument named after her.",
+     "sources": [
+      {
+       "name": "NASA",
+       "url": "https://science.nasa.gov/people/venetia-burney-phair/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "youtube-dating",
+   "theme": "Technology and culture",
+   "title": "YouTube began as a video dating site, and nobody wanted it",
+   "paras": [
+    "In 2005, three friends registered YouTube.com on Valentine's Day. Their plan was a dating site: single people would upload videos describing who they were looking for. One founder, Jawed Karim, recalls the slogan: “Tune in, hook up.”",
+    "No videos came. The founders even placed online ads offering women $20 to post one, and no one replied. So they dropped dating and let people upload anything at all. By June the site had been rebuilt, and that open version is the YouTube we know."
+   ],
+   "image": {
+    "src": "youtube-dating.jpg",
+    "alt": "A drawing of a video page reading: I am a, seeking, with no videos uploaded",
+    "credit": "The first plan, illustrated. Drawing by Oogway",
+    "pos": "50% 50%",
+    "link": "",
+    "licence": "Made for Oogway"
+   },
+   "sources": [
+    {
+     "abbr": "VICE",
+     "name": "Vice",
+     "note": "Quotes Karim's 2007 speech: the slogan, the unanswered $20 offer and the June redesign.",
+     "url": "https://vice.com/en/article/10-years-ago-today-youtube-launched-as-a-dating-website"
+    },
+    {
+     "abbr": "DT",
+     "name": "Digital Trends",
+     "note": "Quotes co-founder Steve Chen saying that after five days no videos had been uploaded, so they opened the site to any video.",
+     "url": "https://digitaltrends.com/?p=934344"
+    }
+   ],
+   "followups": [
+    {
+     "q": "What was the first video on YouTube?",
+     "a": "A 19-second clip called “Me at the zoo”. Karim uploaded it in April 2005, and it shows him in front of the elephants at San Diego Zoo.",
+     "sources": [
+      {
+       "name": "Make Tech Easier",
+       "url": "https://maketecheasier.com/youtubes-first-video-and-dating-origins/"
+      }
+     ]
+    },
+    {
+     "q": "How much did Google pay for YouTube?",
+     "a": "$1.65 billion, paid in Google shares. The deal was announced in October 2006, less than two years after the founders registered the name.",
+     "sources": [
+      {
+       "name": "eWeek",
+       "url": "https://www.eweek.com/search-engines/google-purchases-youtube-for-1-65b/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wright-headline",
+   "theme": "History and technology",
+   "title": "The first big news story about the Wright brothers' flight was mostly invented",
+   "paras": [
+    "On 17 December 1903, Orville and Wilbur Wright flew a powered plane in North Carolina. Their longest flight that day covered 852 feet (260 metres) and lasted 59 seconds. They sent their father a plain telegram with the news.",
+    "The next morning, the Virginian-Pilot newspaper told its readers the machine had flown three miles. A telegraph operator had tipped off a reporter, and with few facts, the paper's writers filled in the rest. The story spread to dozens of newspapers. The Wrights called it “fictitious” and “incorrect in almost every detail”."
+   ],
+   "image": {
+    "src": "wright-flyer.jpg",
+    "alt": "The 1903 Wright Flyer, a wood and cloth biplane",
+    "credit": "The 1903 Wright Flyer. Smithsonian, CC0",
+    "pos": "50% 50%",
+    "link": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000",
+    "licence": "CC0"
+   },
+   "sources": [
+    {
+     "abbr": "WB",
+     "name": "Wright Brothers Aeroplane Company",
+     "note": "A history museum site: what the newspaper printed, how the news leaked and the Wrights' reply.",
+     "url": "https://www.wright-brothers.org/History_Wing/Wright_Story/Inventing_the_Airplane/December_17_1903/Virginia_Pilot_Story.htm"
+    },
+    {
+     "abbr": "NPS",
+     "name": "US National Park Service",
+     "note": "Gives the real distances and times of the flights that day.",
+     "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+    },
+    {
+     "abbr": "POY",
+     "name": "Poynter",
+     "note": "Says the writer did not see the flight and pieced it together from others' reports.",
+     "url": "https://www.poynter.org/?p=308659"
+    }
+   ],
+   "followups": [
+    {
+     "q": "How far did the very first Wright flight go?",
+     "a": "About 120 feet (37 metres), with Orville at the controls, into a strong headwind.",
+     "sources": [
+      {
+       "name": "National Park Service",
+       "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+      }
+     ]
+    },
+    {
+     "q": "How did the Wright brothers' news leak?",
+     "a": "They sent it home by telegraph. An operator who relayed it passed it to a reporter friend, though the brothers had asked for the story to come out in their home town.",
+     "sources": [
+      {
+       "name": "Wright Brothers Aeroplane Company",
+       "url": "https://www.wright-brothers.org/History_Wing/Wright_Story/Inventing_the_Airplane/December_17_1903/Virginia_Pilot_Story.htm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "immortal-jellyfish",
+   "theme": "Nature and science",
+   "title": "A jellyfish smaller than your fingernail can turn itself young again",
+   "paras": [
+    "Turritopsis dohrnii is about 4.5 mm across. When it is injured or starving, it draws in its tentacles, sinks to the sea floor and turns into a blob. A day or so later the blob has become a polyp, the young stage the jellyfish grew from.",
+    "The polyp then buds off new jellyfish, genetic copies of the one that turned into the blob. So it carries on in new bodies, and the cycle can repeat. Even as a polyp, though, it is easy prey: sea slugs and crustaceans hunt it, much as fish and turtles hunt the jellyfish."
+   ],
+   "image": {
+    "src": "jellyfish.jpg",
+    "alt": "A tiny clear jellyfish with a yellow centre against black",
+    "credit": "Turritopsis dohrnii. Dr Karen J. Osborn, CC0",
+    "pos": "50% 50%",
+    "link": "https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg",
+    "licence": "CC0"
+   },
+   "sources": [
+    {
+     "abbr": "NHM",
+     "name": "Natural History Museum, London",
+     "note": "Explains the size, the steps of the change, its discovery and its limits.",
+     "url": "https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+    },
+    {
+     "abbr": "AMNH",
+     "name": "American Museum of Natural History",
+     "note": "Describes the life cycle and how the jellyfish has spread around the world.",
+     "url": "https://www.amnh.org/explore/news-blogs/immortal-jellyfish"
+    }
+   ],
+   "followups": [
+    {
+     "q": "How was the jellyfish's trick discovered?",
+     "a": "By accident, in the 1980s. Two students noticed that young polyps had appeared in a jar of stressed adult jellyfish.",
+     "sources": [
+      {
+       "name": "Natural History Museum",
+       "url": "https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+      }
+     ]
+    },
+    {
+     "q": "Where in the world does this jellyfish live?",
+     "a": "It probably began in the Mediterranean and is now found in oceans worldwide, most likely carried in the water that ships take on for balance.",
+     "sources": [
+      {
+       "name": "Natural History Museum",
+       "url": "https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+      },
+      {
+       "name": "American Museum of Natural History",
+       "url": "https://www.amnh.org/explore/news-blogs/immortal-jellyfish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vuitton-flat-trunk",
+   "theme": "Design and business",
+   "title": "Louis Vuitton made his name by giving the travel trunk a flat lid",
+   "paras": [
+    "In the 1850s, trunks usually had rounded tops, so that rain would run off. That became a nuisance once people travelled by train and steamship, because nothing could be stacked on a dome.",
+    "Louis Vuitton, a Paris trunk maker, gave his a flat top. To keep the water out without the curve, he covered it in a grey waterproof canvas, lighter than the usual leather. The trunks stacked neatly and sold so well that rivals soon copied them."
+   ],
+   "image": {
+    "src": "trunk-lids.jpg",
+    "alt": "A drawing comparing domed trunks that will not stack with flat trunks in a neat pile",
+    "credit": "Domed and flat lids. Drawing by Oogway",
+    "pos": "50% 50%",
+    "link": "",
+    "licence": "Made for Oogway"
+   },
+   "disputed": {
+    "title": "What's disputed: when did Vuitton bring in the flat top?",
+    "versions": [
+     [
+      "The Victoria and Albert Museum",
+      "says 1858."
+     ],
+     [
+      "Louis Vuitton",
+      "says around 1860, and dates the patent to 1867."
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "abbr": "STBY",
+     "name": "Sotheby's",
+     "note": "Explains why rounded tops became a nuisance, and describes the flat, stackable trunk, its canvas and the imitators.",
+     "url": "https://www.sothebys.com/en/articles/editorial-how-louis-vuitton-turned-trunks-into-status-symbols"
+    },
+    {
+     "abbr": "VA",
+     "name": "Victoria and Albert Museum",
+     "note": "Credits Vuitton with bringing the flat-topped trunk to France, and says its watertight design made this possible.",
+     "url": "https://collections.vam.ac.uk/item/O1239929/malle-haute-travelling-trunk-trunk-louis-vuitton"
+    },
+    {
+     "abbr": "LV",
+     "name": "Louis Vuitton",
+     "note": "The company's own timeline: early trunks had rounded lids, and the flat top came around 1860.",
+     "url": "https://eu.louisvuitton.com/eng-e1/magazine/articles/heritage"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Why does Louis Vuitton put “LV” all over its bags?",
+     "a": "To fight fakes. Rivals kept copying the company's designs, so Louis's son Georges created a pattern of LV initials and flowers in 1896 that was meant to be hard to imitate.",
+     "sources": [
+      {
+       "name": "Sotheby's",
+       "url": "https://www.sothebys.com/en/articles/editorial-how-louis-vuitton-turned-trunks-into-status-symbols"
+      }
+     ]
+    },
+    {
+     "q": "Did Louis Vuitton also make locks?",
+     "a": "His company did. In 1889 Georges patented a lock that was hard to pick, and it let a customer open all their luggage with one key.",
+     "sources": [
+      {
+       "name": "Louis Vuitton",
+       "url": "https://eu.louisvuitton.com/eng-e1/magazine/articles/heritage"
+      }
+     ]
+    }
+   ]
+  }
  ]
 ];
