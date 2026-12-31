@@ -3481,5 +3481,409 @@ window.DAYS = [
     }
    ]
   }
+ ],
+ [
+  {
+   "id": "porsche-911",
+   "theme": "Business and design",
+   "title": "The Porsche 911 got its name because Peugeot objected to “901”",
+   "paras": [
+    "In 1963, Porsche unveiled its new sports car at the Frankfurt motor show and called it the 901. The next year, as it was about to sell the car, the French carmaker Peugeot objected. Peugeot said that in France, it owned the right to name cars with three digits and a zero in the middle.",
+    "Porsche had already printed its brochures and made the metal badges. Rather than fight, it swapped the zero for a second 1. The 901 became the 911, now one of the most famous names in motoring."
+   ],
+   "image": {
+    "src": "porsche-901.jpg",
+    "alt": "A white 1964 Porsche 901 parked on grass",
+    "credit": "An early one, a 1964 Porsche 901. MrWalkr, CC BY-SA 4.0",
+    "pos": "50% 50%",
+    "link": "https://commons.wikimedia.org/wiki/File:1964_Porsche_901.jpg",
+    "licence": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "abbr": "PORS",
+     "name": "Porsche Newsroom",
+     "note": "Porsche's own history: the objection, the printed brochures and badges, and the change to 911.",
+     "url": "https://newsroom.porsche.com/en/history/porsche-history-901-911-iaa-12274.html"
+    },
+    {
+     "abbr": "CLAS",
+     "name": "Porsche Classic",
+     "note": "Says Peugeot raised the objection at the Paris show in October 1964, after series production had begun.",
+     "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/911-f/911-f-901/"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Are there any real Porsche 901s?",
+     "a": "Yes. Porsche built 82 cars as the 901 before the name changed.",
+     "sources": [
+      {
+       "name": "Porsche Classic",
+       "url": "https://www.porsche.com/usa/accessoriesandservice/classic/models/911-f/911-f-901/"
+      }
+     ]
+    },
+    {
+     "q": "Did the number 901 disappear from the Porsche 911?",
+     "a": "No. For many years, the factory's part numbers for the 911 still began with 901.",
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/auto/secrets-of-the-porsche-911.print"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dior-new-look",
+   "theme": "Art and history",
+   "title": "Dior's 1947 dresses used so much cloth that women protested against them",
+   "paras": [
+    "In February 1947, the Paris designer Christian Dior showed tiny waists and long, full skirts. An American magazine editor called it the “New Look”. In Britain, where clothes were still rationed, a plain wartime dress was limited to under 2 metres of fabric. A Dior-style day dress took about 15.",
+    "Some women loved it after years of austerity. Others were furious. In Paris, people tore dresses off models in the street, and in Texas women formed “Little Below the Knee” clubs. The style caught on anyway, and made Dior's name."
+   ],
+   "image": {
+    "src": "dior-new-look.jpg",
+    "alt": "A mannequin in a cream jacket with a tiny waist and a long full black skirt",
+    "credit": "Dior’s New Look, Denver Art Museum. SpiritedMichelle, CC BY-SA 4.0",
+    "pos": "50% 50%",
+    "link": "https://commons.wikimedia.org/wiki/File:Dior_denver_art1.jpg",
+    "licence": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "abbr": "MO",
+     "name": "Mass Observation",
+     "note": "A British research archive: the fabric figures and what people said in 1947, including the protests in Paris and America.",
+     "url": "https://massobs.org.uk/2026/06/03/what-was-the-big-fashion-controversy-of-1947/"
+    },
+    {
+     "abbr": "VA",
+     "name": "Victoria and Albert Museum",
+     "note": "Describes the New Look, who named it, the British government's disapproval and its later popularity.",
+     "url": "https://www.vam.ac.uk/articles/the-golden-age-of-couture"
+    },
+    {
+     "abbr": "SEP",
+     "name": "The Saturday Evening Post",
+     "note": "Describes the American protest groups and how Dior's designs changed afterwards.",
+     "url": "https://www.saturdayeveningpost.com/2024/05/the-american-women-who-defied-dior/"
+    }
+   ],
+   "followups": [
+    {
+     "q": "What did the protesters in America say was wrong with Dior's skirts?",
+     "a": "That they took women's freedom backwards. The long, heavy skirts restricted movement, and used more cloth, so they cost more. In Texas the slogan was “the Alamo fell, but our hemlines will not!”",
+     "sources": [
+      {
+       "name": "The Saturday Evening Post",
+       "url": "https://www.saturdayeveningpost.com/2024/05/the-american-women-who-defied-dior/"
+      }
+     ]
+    },
+    {
+     "q": "Did British royals wear the New Look?",
+     "a": "Yes. The government condemned it at first, but Princess Margaret took it up, which helped make it popular.",
+     "sources": [
+      {
+       "name": "Victoria and Albert Museum",
+       "url": "https://www.vam.ac.uk/articles/the-golden-age-of-couture"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boole-hinton",
+   "theme": "Science and technology",
+   "title": "A “godfather of AI” descends from the man behind computers' yes-or-no logic",
+   "paras": [
+    "In 1854, George Boole, a largely self-taught maths professor in Cork, Ireland, showed that reasoning could be written as simple yes-or-no steps, joined by words like “and”, “or” and “not”. Long after his death, that idea became a foundation of computer circuits.",
+    "His great-great-grandson is Geoffrey Hinton, one of the people called a godfather of AI. Hinton spent decades on neural networks, computer programs loosely modelled on the brain, even when professors discouraged him. In 2024 he shared the Nobel Prize in Physics for that work."
+   ],
+   "image": {
+    "src": "boole-hinton.jpg",
+    "alt": "Portraits of George Boole and Geoffrey Hinton side by side",
+    "credit": "Boole (public domain) and Hinton (Arthur Petron, CC BY-SA 4.0)",
+    "pos": "50% 30%",
+    "link": "https://commons.wikimedia.org/wiki/File:Geoffrey_E._Hinton,_2024_Nobel_Prize_Laureate_in_Physics_(3x4_cropped).jpg",
+    "licence": "CC BY-SA 4.0"
+   },
+   "sources": [
+    {
+     "abbr": "IE",
+     "name": "Irish Examiner",
+     "note": "Tells Boole's story in Cork, explains his yes-or-no logic and its link to computers, and names Hinton as his descendant.",
+     "url": "https://www.irishexaminer.com/lifestyle/people/arid-41524001.html?type=app"
+    },
+    {
+     "abbr": "CE",
+     "name": "The Canadian Encyclopedia",
+     "note": "Gives Hinton's family line, his early work on neural networks and why he left Google.",
+     "url": "https://thecanadianencyclopedia.ca/en/article/geoffrey-hinton"
+    },
+    {
+     "abbr": "NOB",
+     "name": "The Nobel Prize",
+     "note": "Gives the 2024 physics award and what it was for.",
+     "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Why did Geoffrey Hinton leave Google?",
+     "a": "He left in 2023, worried about the risks of AI being developed quickly and without restraint.",
+     "sources": [
+      {
+       "name": "The Canadian Encyclopedia",
+       "url": "https://thecanadianencyclopedia.ca/en/article/geoffrey-hinton"
+      }
+     ]
+    },
+    {
+     "q": "How did George Boole die?",
+     "a": "In 1864 he walked several miles through heavy rain to give a lecture. He developed a fever that settled in his lungs, and died of pneumonia two weeks later, aged 49.",
+     "sources": [
+      {
+       "name": "Irish Examiner",
+       "url": "https://www.irishexaminer.com/lifestyle/people/arid-41524001.html?type=app"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "root-bridges",
+   "theme": "Nature and culture",
+   "title": "In Meghalaya, people grow bridges from living tree roots that last centuries",
+   "paras": [
+    "In Meghalaya, in India's north-east, monsoon rains swell the rivers and cut villages off. So the Khasi and Jaintia people grow their crossings. They plant an Indian rubber tree on the bank and guide its hanging roots across the water on a frame of bamboo or palm.",
+    "It takes decades, so a bridge begun by one generation is finished by another. The roots thicken and fuse where they touch. Some bridges stretch more than 50 metres, half a football pitch, and can last hundreds of years, growing stronger with age."
+   ],
+   "image": {
+    "src": "root-bridge.jpg",
+    "alt": "A two-level bridge of living tree roots over a clear stream in a forest",
+    "credit": "Nongriat, Meghalaya. Arshiya Urveeja Bose, CC BY 2.0",
+    "pos": "50% 50%",
+    "link": "https://commons.wikimedia.org/wiki/File:Living_root_bridges,_Nongriat_village,_Meghalaya2.jpg",
+    "licence": "CC BY 2.0"
+   },
+   "sources": [
+    {
+     "abbr": "TUM",
+     "name": "Technical University of Munich",
+     "note": "Its researchers studied 74 bridges: how they are grown, their length and their lifespan.",
+     "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/35782"
+    },
+    {
+     "abbr": "CNN",
+     "name": "CNN",
+     "note": "Says they take decades to complete, grow stronger over time and have outlasted steel in the damp climate.",
+     "url": "https://amp.cnn.com/cnn/style/article/living-bridges-india-scn/index.html"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Why not build steel bridges in Meghalaya instead?",
+     "a": "Steel quickly rusts and decays in the damp climate. The living bridges have proved more durable.",
+     "sources": [
+      {
+       "name": "CNN",
+       "url": "https://amp.cnn.com/cnn/style/article/living-bridges-india-scn/index.html"
+      }
+     ]
+    },
+    {
+     "q": "Could cities use living bridges or buildings?",
+     "a": "Some architects think so. A researcher in the Munich team uses living plants as building material, because they can cool cities without taking extra space.",
+     "sources": [
+      {
+       "name": "Technical University of Munich",
+       "url": "https://www.tum.de/en/news-and-events/all-news/press-releases/details/35782"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ferrari-1957",
+   "theme": "History and culture",
+   "title": "After a deadly 1957 race, the Vatican's newspaper likened Ferrari to a child-eating god",
+   "paras": [
+    "The Mille Miglia was a thousand-mile race on ordinary Italian roads, with crowds standing at the edge. On 12 May 1957, a Ferrari driven by a Spanish nobleman, Alfonso de Portago, burst a tyre at about 155 mph (250 km/h) and flew into the spectators. Portago, his co-driver Edmund Nelson and nine onlookers died. Five of them were children.",
+    "The Vatican's newspaper compared Enzo Ferrari to Saturn, the god who devoured his own children. Ferrari was charged with manslaughter and later cleared. The race was never run again."
+   ],
+   "image": {
+    "src": "mille-miglia.jpg",
+    "alt": "Two Ferrari racing cars crossing the finish line past a packed crowd",
+    "credit": "The finish of the 1957 Mille Miglia. Public domain",
+    "pos": "50% 50%",
+    "link": "https://commons.wikimedia.org/wiki/File:1957-05-12_Mille_Miglia_winners_Ferrari_315_Taruffi_sn0684_e_von_Trips_sn0674.jpg",
+    "licence": "Public domain"
+   },
+   "sources": [
+    {
+     "abbr": "HIST",
+     "name": "History.com",
+     "note": "Gives the account of the crash, the Vatican newspaper's comparison, the charges, the acquittal and the end of the race.",
+     "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Why did the tyre on Portago's Ferrari burst?",
+     "a": "It was probably punctured by a “cat's eye”, a reflective marker set into the road. One panel of experts first blamed Ferrari's choice of tyres, but a later panel of engineers blamed the markers.",
+     "sources": [
+      {
+       "name": "History.com",
+       "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race"
+      }
+     ]
+    },
+    {
+     "q": "What happened to road racing in Italy after the crash?",
+     "a": "It stopped. Italy cancelled all races on public roads, and the Mille Miglia of 1957 was the last one.",
+     "sources": [
+      {
+       "name": "History.com",
+       "url": "https://www.history.com/articles/the-horrific-1957-ferrari-crash-that-ended-the-mille-miglia-race"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kelly-bag",
+   "theme": "Design and culture",
+   "title": "Grace Kelly hid her pregnancy behind a Hermès bag, which took her name",
+   "paras": [
+    "Hermès had been making a roomy strapped handbag since the 1930s, under the unglamorous name Sac à Dépêches, or dispatch bag. Then in 1956 Grace Kelly, the Hollywood star who had just married the Prince of Monaco, was photographed holding one in front of her to shield her pregnancy from the cameras.",
+    "Life magazine ran the picture, and it travelled around the world. Sales jumped, and people began calling it the Kelly. In 1977, Hermès made the name official. It is still called the Kelly today."
+   ],
+   "image": {
+    "src": "kelly-bag.jpg",
+    "alt": "Grace Kelly, beside a green Hermès Kelly bag",
+    "credit": "Kelly (MGM, public domain) and a Kelly bag (Wen-Cheng Liu, CC BY-SA 2.0)",
+    "pos": "50% 30%",
+    "link": "https://commons.wikimedia.org/wiki/File:Kelly_Bag.jpg",
+    "licence": "CC BY-SA 2.0"
+   },
+   "sources": [
+    {
+     "abbr": "STBY",
+     "name": "Sotheby's",
+     "note": "Describes the 1956 photograph, its publication by Life, the jump in sales and the official renaming in 1977.",
+     "url": "https://www.sothebys.com/en/articles/anatomy-of-an-artwork-a-style-icon"
+    },
+    {
+     "abbr": "HRMS",
+     "name": "Hermès",
+     "note": "Says Robert Dumas, of the Hermès family, designed the bag in the 1930s, and that the photograph made it a legend.",
+     "url": "https://www.hermes.com/au/en/content/142301-106196-kelly-au/"
+    },
+    {
+     "abbr": "SCMP",
+     "name": "South China Morning Post",
+     "note": "Says Kelly first got the bag as part of her wardrobe for a Hitchcock film, To Catch a Thief.",
+     "url": "https://scmp.com/magazines/style/luxury/article/3202557/how-grace-kelly-made-hermes-kelly-bag-fashion-icon-princess-donned-sac-depeches-alfred-hitchcocks"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Is the Birkin also named after a real woman?",
+     "a": "Yes, the singer and actor Jane Birkin. Her own original bag sold at Sotheby's in Paris in 2025 for 8.6 million euros, to a collector from Japan.",
+     "sources": [
+      {
+       "name": "ABC7",
+       "url": "https://abc7.com/post/jane-birkins-original-herms-bag-sells-auction-whopping-86-million-euros/17066649/"
+      }
+     ]
+    },
+    {
+     "q": "Where had Grace Kelly first come across the bag?",
+     "a": "On a film set. It was part of her character's wardrobe in Alfred Hitchcock's To Catch a Thief, and she kept it after filming.",
+     "sources": [
+      {
+       "name": "South China Morning Post",
+       "url": "https://scmp.com/magazines/style/luxury/article/3202557/how-grace-kelly-made-hermes-kelly-bag-fashion-icon-princess-donned-sac-depeches-alfred-hitchcocks"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sahara-amazon",
+   "theme": "Nature and science",
+   "title": "Dust blown from the Sahara helps feed the Amazon rainforest",
+   "paras": [
+    "Every year, winds lift dust from across the Sahara and the dry lands just south of it, and carry some of it over the Atlantic to South America. One especially rich patch is in Chad: the bed of a huge lake that dried up long ago. Its rock is made of dead microorganisms, and holds phosphorus, a nutrient plants can't do without.",
+    "Using a satellite, NASA estimated that about 27 million tonnes of Saharan dust settle on the Amazon basin each year, carrying about 22,000 tonnes of phosphorus. That is roughly what the rainforest loses as rain washes its soil into rivers. A desert is helping to top up a jungle."
+   ],
+   "image": {
+    "src": "sahara-dust.jpg",
+    "alt": "A satellite view of a tan plume of dust blowing from Africa across the Atlantic",
+    "credit": "Saharan dust crossing the Atlantic. NASA",
+    "pos": "50% 60%",
+    "link": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001041",
+    "licence": "Public domain"
+   },
+   "disputed": {
+    "title": "What's disputed: is Saharan dust the Amazon's main outside source of phosphorus?",
+    "versions": [
+     [
+      "NASA's study",
+      "says the dust brings about as much as the forest loses each year."
+     ],
+     [
+      "A University of Miami study",
+      "says smoke from fires in Africa may supply even more than the dust does."
+     ]
+    ]
+   },
+   "sources": [
+    {
+     "abbr": "NASA",
+     "name": "NASA",
+     "note": "Gives the satellite estimates for dust and phosphorus, and points to the old lake bed in Chad as a source of phosphorus-rich dust.",
+     "url": "https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants"
+    },
+    {
+     "abbr": "UMD",
+     "name": "University of Maryland",
+     "note": "The university of the lead scientist: says the phosphorus arriving roughly matches what rain removes.",
+     "url": "https://cmns.umd.edu/news-events/news/massive-amounts-saharan-dust-fertilize-amazon-rainforest"
+    },
+    {
+     "abbr": "MIA",
+     "name": "University of Miami",
+     "note": "Reports the study of smoke from African fires.",
+     "url": "https://news.miami.edu/rsmas/stories/2019/07/african-smoke-is-fertilizing-amazon-rainforest-and-oceans-new-study-finds.html"
+    }
+   ],
+   "followups": [
+    {
+     "q": "Does the same amount of dust arrive every year?",
+     "a": "No. It varies a great deal. In the years studied, 2007 carried the most and 2011 the least, and wetter years in the lands south of the Sahara were usually followed by less dust.",
+     "sources": [
+      {
+       "name": "University of Maryland",
+       "url": "https://cmns.umd.edu/news-events/news/massive-amounts-saharan-dust-fertilize-amazon-rainforest"
+      }
+     ]
+    },
+    {
+     "q": "Where does the rest of the Sahara's dust go?",
+     "a": "Much of it drops into the Atlantic on the way. About 43 million tonnes a year travel beyond the Amazon's longitude and on to the Caribbean.",
+     "sources": [
+      {
+       "name": "NASA",
+       "url": "https://www.nasa.gov/missions/calipso/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants"
+      }
+     ]
+    }
+   ]
+  }
  ]
 ];
